@@ -77,6 +77,8 @@ https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/
 
 更多实时更新、实操资源和交流在我的 X：[@qi9098](https://x.com/qi9098)。
 
+想一起聊 AI 工具的，可以申请进我的 X 群：[wousp 的 AI 交流群](https://x.com/i/chat/group_join/g2060761523975270554/1zZ720v4C2)。要有 X 账号，点开后申请加入，我看到就批。
+
 若本书对你有帮助，请在页面右上角点个 Star :star: 支持一下，谢谢！
 
 ## 贡献
