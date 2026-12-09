@@ -22,4 +22,4 @@
 
 ---
 
-<p align="center"><a href="../第2章/小结.md">← 2.7 小结</a> ｜ <a href="../前言.md#目录">目录</a> ｜ <a href="商机全球找.md">3.1 商机全球找 →</a></p>
+<p align="center"><a href="../第2章/小结.md">← 2.8 小结</a> ｜ <a href="../前言.md#目录">目录</a> ｜ <a href="商机全球找.md">3.1 商机全球找 →</a></p>

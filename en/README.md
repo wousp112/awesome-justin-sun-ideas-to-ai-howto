@@ -65,6 +65,7 @@ Chapter 2, Arm yourself with theory
 - [2.4 The game gets patched](../第2章/游戏版本更新.md). A few first-hand sources, and an AI that reads them for changes.
 - [2.5 Fill what you lack](../第2章/缺啥补啥.md). A mock deliverable in a real job's format, and your biggest gap.
 - [2.6 Old-money assets and new-money assets](../第2章/老登和新登.md). An inventory of your money, skills and information sources.
+- [2.7 A hybrid of three people](../第2章/三个人的hybrid.md). A table of three people you know well and the one thing you take from each.
 
 Chapter 3, Opportunity
 
@@ -81,6 +82,7 @@ Chapter 4, Body and freedom
 - [4.2 Instrument your health first](../第4章/健康先埋点.md). A table of lab results and questions for your doctor.
 - [4.3 Freedom first, wealth after](../第4章/先自由后财富.md). Your minimum monthly spend and your buffer, worked out.
 - [4.4 Create more, consume less](../第4章/多创造少消费.md). One tutorial, published.
+- [4.5 Give the goal a check-in date](../第4章/定个验收日.md). A file with your starting number, target, date and how it will be measured.
 
 Chapter 5, Placing bets
 
@@ -92,6 +94,6 @@ Appendix
 
 - [Tool table](../工具总表.md), Chinese. Every tool in the book with price, mainland China access and the date it was last checked.
 - [Templates](../模板/README.md), Chinese.
-- Transcripts, Chinese, timestamped: [Alan Shao interview](../邵艾伦/全文.md), [William Joy interview](../金明/全文.md). How they were made is in [全文说明](../全文说明.md).
+- Transcripts, Chinese, timestamped: [Alan Shao interview](../邵艾伦/全文.md), [William Joy interview, part one](../金明/全文.md) and [part two](../金明/下半场全文.md). How they were made is in [全文说明](../全文说明.md).
 
 Chapter 5 covers positions and markets. Those views are Justin Sun's own. The guides there help you record, research and review. They do not tell you what to buy or sell.
