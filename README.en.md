@@ -38,7 +38,7 @@
 
 ## Start here
 
-"Sun Xue" (孙学) is what Justin Sun calls his own way of thinking. He says its best feature is that it installs at zero cost, like distilling a skill into an AI. This repo takes the ideas you can act on and turns them into 25 AI how-tos. Each one has the original quote with a video timestamp, a prompt for your agent, and manual steps. The Chinese edition is the source. The guides below also have an English page.
+"Sun Xue" (孙学) is what Justin Sun calls his own way of thinking. He says its best feature is that it installs at zero cost, like distilling a skill into an AI. This repo takes the ideas you can act on and turns them into 27 AI how-tos. Each one has the original quote with a video timestamp, a prompt for your agent, and manual steps. The Chinese edition is the source. The guides below also have an English page.
 
 | If you want to | Open | You get |
 | --- | --- | --- |
@@ -48,7 +48,7 @@
 | Turn daily notes into a daily review | [1.1 Put your life on AI](en/1.1-ai-your-life.md) | One local folder plus quick notes, and an AI that writes the report |
 | Hand a chore to a free AI tier | [1.2 You can start with no money](en/1.2-start-with-no-money.md) | One repetitive task written as a workflow your AI runs |
 | Decide with three models | [1.3 Trust AI one hundred percent](en/1.3-trust-ai.md) | Three answers to one question, ordered from bold to cautious |
-| See all 25 guides | [English preface and contents](en/README.md#contents) | Five chapters, each guide with a one-line summary |
+| See all 27 guides | [English preface and contents](en/README.md#contents) | Five chapters, each guide with a one-line summary |
 
 Everything else is in Chinese for now: the other 19 guides, the [tool table](工具总表.md) with prices and mainland China access, the [mind map](思维导图.md), and both timestamped transcripts.
 
@@ -68,8 +68,9 @@ No Node.js, or using a web chat AI: copy [AGENT.md](AGENT.md) into the chat, the
 | --- | --- | --- | --- |
 | [How young people can win in the AI era](https://www.youtube.com/watch?v=0Z-vhBvBmUY) | [Alan Shao @AlanShao111](https://x.com/AlanShao111) | 4 h 22 min | Using AI in daily life, cross-border pricing, free compute, health, freedom |
 | [The AI golden age: where should ordinary people bet?](https://www.youtube.com/watch?v=o9Jn__LGGI4) | William Joy (金明) | 47 min | Quantum risk to Bitcoin, US debt, AI applications, health data, his own positions |
+| [Beyond the controversy: the best way to evolve](https://www.youtube.com/watch?v=lFnc_92IeEI) | William Joy (金明) | 36 min | Part two of the same sitting. Learning from Buffett, Musk and Trump, deciding with Claude, his body-fat plan |
 
-Both transcripts were made with Gemini and spot-checked against the audio. Quotes on the English pages are our translations, so check the Chinese wording and the video before you cite them. Justin Sun's views and positions in the second interview are his own. The guides teach you to record and review your own judgments. They do not tell you what to buy or sell.
+All three transcripts were made with Gemini and spot-checked against the audio. Quotes on the English pages are our translations, so check the Chinese wording and the video before you cite them. Justin Sun's views and positions in the William Joy interview are his own. The guides teach you to record and review your own judgments. They do not tell you what to buy or sell.
 
 ## Updates and contributing
 
