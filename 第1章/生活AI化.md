@@ -75,7 +75,7 @@
 | 存文件、看文件 | [Obsidian](https://obsidian.md) | [思源笔记](https://b3log.org/siyuan/) |
 | 读文件、写日报 | Claude Code / Codex | Kimi Code / Qwen Code |
 | 睡眠和活动 | [Oura Ring](https://ouraring.com)（孙宇晨在用） | [Zepp](https://www.zepp.com) + Amazfit、华为手环 |
-| 健康数据导出 | [Health Auto Export](https://www.healthexportapp.com)（iPhone） | 手环 App 自带导出 |
+| 健康数据导出 | [Health Auto Export](https://www.healthyapps.dev)（iPhone） | 手环 App 自带导出 |
 | 语音和照片自动记录 | [Remember This](https://rememberthis.ai/docs)（Mac） | 手机录音加相册，手动丢进 `收件箱` |
 
 ---
