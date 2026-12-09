@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="前言.md">
+  <a href="en/README.md">
     <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover_dark.png"><img src="assets/cover.png" width="600" alt="Sun Xue, Zero-Cost Install"></picture></a>
 </p>
 
@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="前言.md">
+  <a href="en/README.md">
     <img src="assets/btn_read_en.svg" height="45" alt="Start reading"></a>
-  <a href="前言.md#装进-agent">
+  <a href="#install-it-into-your-agent">
     <img src="assets/btn_agent_en.svg" height="45" alt="Install skill"></a>
 </p>
 
@@ -29,29 +29,54 @@
   ｜
   English
   ｜
+  <a href="en/README.md#contents">Contents</a>
+  ｜
+  <a href="工具总表.md">Tool table</a>
+  ｜
   <a href="https://x.com/qi9098">X (@qi9098)</a>
 </p>
 
-## About this book
+## Start here
 
-"Sun Xue" is what Justin Sun calls his own way of thinking. He says its best feature is that it installs at zero cost, like distilling a skill into an AI. This repo takes the ideas from two Chinese interviews with him and turns them into 25 step-by-step AI how-tos and a skill you can install into your own AI. More updates and discussions live on X at [@qi9098](https://x.com/qi9098).
+"Sun Xue" (孙学) is what Justin Sun calls his own way of thinking. He says its best feature is that it installs at zero cost, like distilling a skill into an AI. This repo takes the ideas you can act on and turns them into 25 AI how-tos. Each one has the original quote with a video timestamp, a prompt for your agent, and manual steps. The Chinese edition is the source. The guides below also have an English page.
+
+| If you want to | Open | You get |
+| --- | --- | --- |
+| Find a 90% off overseas AI plan | [3.5 Cross-border pricing](en/3.5-cross-border-pricing.md) | Google One AI Ultra lists at $199.99 a month. The real $19.99 intro price for three months, what it takes, and how to check |
+| Run a one-off heavy job on a free GPU | [1.6 Free compute](en/1.6-free-compute.md) | Batch transcription and similar jobs on Google Colab or ModelScope, results saved to your drive |
+| Set up your first agent from zero | [0.1 Install an AI that can work on your computer](en/0.1-setup.md) | An agent that reads local files, so every prompt in the book can be pasted and run |
+| Turn daily notes into a daily review | [1.1 Put your life on AI](en/1.1-ai-your-life.md) | One local folder plus quick notes, and an AI that writes the report |
+| Hand a chore to a free AI tier | [1.2 You can start with no money](en/1.2-start-with-no-money.md) | One repetitive task written as a workflow your AI runs |
+| Decide with three models | [1.3 Trust AI one hundred percent](en/1.3-trust-ai.md) | Three answers to one question, ordered from bold to cautious |
+| See all 25 guides | [English preface and contents](en/README.md#contents) | Five chapters, each guide with a one-line summary |
+
+Everything else is in Chinese for now: the other 19 guides, the [tool table](工具总表.md) with prices and mainland China access, the [mind map](思维导图.md), and both timestamped transcripts.
+
+## Install it into your agent
+
+If you use Claude Code, Codex or a similar agent, one command installs the book's approach:
+
+```bash
+npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto
+```
+
+No Node.js, or using a web chat AI: copy [AGENT.md](AGENT.md) into the chat, then describe your situation. It replies in your language.
+
+## Sources
 
 | Interview | Host | Length | What it covers |
 | --- | --- | --- | --- |
-| [How young people can win in the AI era](https://www.youtube.com/watch?v=0Z-vhBvBmUY) | [Alan Shao @AlanShao111](https://x.com/AlanShao111) | 4 h 22 min | Using AI in daily life, cross-border pricing arbitrage, free GPU compute, health, freedom |
+| [How young people can win in the AI era](https://www.youtube.com/watch?v=0Z-vhBvBmUY) | [Alan Shao @AlanShao111](https://x.com/AlanShao111) | 4 h 22 min | Using AI in daily life, cross-border pricing, free compute, health, freedom |
 | [The AI golden age: where should ordinary people bet?](https://www.youtube.com/watch?v=o9Jn__LGGI4) | William Joy (金明) | 47 min | Quantum risk to Bitcoin, US debt, AI applications, health data, his own positions |
 
-| If you want to | Open |
-| --- | --- |
-| Get a plan from your AI | [AGENT.md](AGENT.md). Copy it to Claude, ChatGPT, or Codex, then describe your situation. Your AI will reply in your language. |
-| Install it as a skill | Run `npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto`. It works with Claude Code, Codex, and other agents that read skills. |
-| Check the newest high-ROI guides | [3.5 Cross-border pricing](第3章/跨境差价.md) (Google One AI Ultra intro pricing) and [1.6 Free compute](第1章/免费算力.md) (Colab / ModelScope free GPUs) |
-| See both interviews on one page | [思维导图.md](思维导图.md), the mind map (Chinese) |
-| Follow step-by-step guides | [Chapter 1](第1章/README.md) through [Chapter 5](第5章/README.md), 25 guides grouped by theme, with tool picks and a prompt for your agent (Chinese) |
-| Compare tools | [工具总表.md](工具总表.md), every tool in the guides with price and access in mainland China, each row dated when it was last checked (Chinese) |
-| Read the key ideas | [Alan Shao summary](邵艾伦/精华.md) and [William Joy summary](金明/精华.md), with video timestamps (Chinese) |
-| Read the full interviews | [Alan Shao transcript](邵艾伦/全文.md) and [William Joy transcript](金明/全文.md), timestamped, with a topic index and a list of corrections (Chinese) |
+Both transcripts were made with Gemini and spot-checked against the audio. Quotes on the English pages are our translations, so check the Chinese wording and the video before you cite them. Justin Sun's views and positions in the second interview are his own. The guides teach you to record and review your own judgments. They do not tell you what to buy or sell.
 
-Both transcripts were made with Gemini and spot-checked against the audio. Check names and exact quotes against the video before you cite them. Justin Sun's views and positions in the second interview are his own. The guides teach you to record and review your own judgments, not what to buy or sell.
+## Updates and contributing
 
-License: everything except the two transcripts is CC BY 4.0. The interviews belong to their original creators. See [LICENSE](LICENSE).
+Updates and discussion are on X at [@qi9098](https://x.com/qi9098). If the book helps you, a star on this repo is appreciated.
+
+Prices and links are rechecked on the first Monday of each month, following the [checklist](CHECKLIST.md). To report a wrong quote, timestamp, link or price, open a [correction issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=correction.yml). To suggest a tool, open a [tool issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=tool.yml). Writing rules are in [CONTRIBUTING](CONTRIBUTING.md) and changes are logged in [CHANGELOG](CHANGELOG.md), both in Chinese.
+
+## License
+
+Everything except the two transcripts is [CC BY 4.0](LICENSE). The interviews belong to their original creators.
