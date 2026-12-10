@@ -78,6 +78,14 @@ Updates and discussion are on X at [@qi9098](https://x.com/qi9098). If the book 
 
 Prices and links are rechecked on the first Monday of each month, following the [checklist](CHECKLIST.md). To report a wrong quote, timestamp, link or price, open a [correction issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=correction.yml). To suggest a tool, open a [tool issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=tool.yml). Writing rules are in [CONTRIBUTING](CONTRIBUTING.md) and changes are logged in [CHANGELOG](CHANGELOG.md), both in Chinese.
 
+## Sponsors
+
+The book is free to read and has no sponsors yet. This is where a sponsor's name, link and one-line description will go.
+
+> Want to sponsor it? Open a [sponsorship issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=sponsor.yml) and say who you are and what you'd like to show here. Issues are public, so for anything you'd rather not post in the open, find me on X at [@qi9098](https://x.com/qi9098). For now this is only a conversation, and no money is involved.
+
+This slot is the only thing a sponsor gets. Which tools the guides recommend and how the tool table is ordered still depend on how well the tools work. Nothing promotional goes into [AGENT.md](AGENT.md) or the skill.
+
 ## License
 
 Everything except the two transcripts is [CC BY 4.0](LICENSE). The interviews belong to their original creators.

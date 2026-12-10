@@ -81,6 +81,14 @@ https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/
 
 若本书对你有帮助，请在页面右上角点个 Star :star: 支持一下，谢谢！
 
+## 赞助
+
+这本书免费看，现在还没有赞助方。位置先留在这里，以后放赞助方的名字、链接和一句介绍。
+
+> 想赞助的话，开一个[赞助咨询 issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=sponsor.yml)，说说你是谁、想放什么。issue 谁都看得到，不方便公开讲的，到 X 上找我 [@qi9098](https://x.com/qi9098)。现在先聊，不收钱。
+
+赞助能换到的只有这一个位置。教程里推荐哪个工具、工具总表怎么排，照旧按好不好用来，跟谁赞助了没有关系。[AGENT.md](AGENT.md) 和 skill 里不放推广。
+
 ## 贡献
 
 本书仍在持续更新，每月第一个周一照 [巡检清单](CHECKLIST.md) 核一遍价格和链接，欢迎一起把它改得更准。

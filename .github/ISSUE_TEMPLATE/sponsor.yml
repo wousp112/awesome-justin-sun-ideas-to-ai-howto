@@ -1,0 +1,28 @@
+name: 赞助咨询 / Sponsorship
+description: 想赞助这本书，先在这里聊 / Ask about sponsoring this book
+title: "赞助咨询 "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这个 issue 谁都看得到，联系方式、报价这类不方便公开的内容不用写在这里。现在只是先聊，不收钱。
+
+        This issue is public, so leave out contact details, budgets and anything else you would not post in the open. For now this is only a conversation, and no money is involved.
+  - type: input
+    id: who
+    attributes:
+      label: 你是谁 / Who you are
+      description: 产品或团队的名字和官网。 / Product or team name, and its website.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 想在赞助位放什么 / What you would like to show
+      description: 名字、链接和一句介绍。 / A name, a link and a one-line description.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: 还想说的 / Anything else
