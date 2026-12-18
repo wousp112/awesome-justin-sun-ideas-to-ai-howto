@@ -21,4 +21,4 @@
 
 ---
 
-<p align="center"><a href="../第3章/小结.md">← 3.7 小结</a> ｜ <a href="../前言.md#目录">目录</a> ｜ <a href="身体是本钱.md">4.1 身体是本钱 →</a></p>
+<p align="center"><a href="../第3章/小结.md">← 3.8 小结</a> ｜ <a href="../前言.md#目录">目录</a> ｜ <a href="身体是本钱.md">4.1 身体是本钱 →</a></p>
