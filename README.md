@@ -24,7 +24,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Claude%20Code-snow?logo=claude&logoColor=D97757" alt="Claude Code" />
   <img src="https://img.shields.io/badge/Codex-snow?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BT3BlbkFJPC90aXRsZT48cGF0aCBkPSJNMjIuMjgxOSA5LjgyMTFhNS45ODQ3IDUuOTg0NyAwIDAgMC0uNTE1Ny00LjkxMDggNi4wNDYyIDYuMDQ2MiAwIDAgMC02LjUwOTgtMi45QTYuMDY1MSA2LjA2NTEgMCAwIDAgNC45ODA3IDQuMTgxOGE1Ljk4NDcgNS45ODQ3IDAgMCAwLTMuOTk3NyAyLjkgNi4wNDYyIDYuMDQ2MiAwIDAgMCAuNzQyNyA3LjA5NjYgNS45OCA1Ljk4IDAgMCAwIC41MTEgNC45MTA3IDYuMDUxIDYuMDUxIDAgMCAwIDYuNTE0NiAyLjkwMDFBNS45ODQ3IDUuOTg0NyAwIDAgMCAxMy4yNTk5IDI0YTYuMDU1NyA2LjA1NTcgMCAwIDAgNS43NzE4LTQuMjA1OCA1Ljk4OTQgNS45ODk0IDAgMCAwIDMuOTk3Ny0yLjkwMDEgNi4wNTU3IDYuMDU1NyAwIDAgMC0uNzQ3NS03LjA3Mjl6bS05LjAyMiAxMi42MDgxYTQuNDc1NSA0LjQ3NTUgMCAwIDEtMi44NzY0LTEuMDQwOGwuMTQxOS0uMDgwNCA0Ljc3ODMtMi43NTgyYS43OTQ4Ljc5NDggMCAwIDAgLjM5MjctLjY4MTN2LTYuNzM2OWwyLjAyIDEuMTY4NmEuMDcxLjA3MSAwIDAgMSAuMDM4LjA1MnY1LjU4MjZhNC41MDQgNC41MDQgMCAwIDEtNC40OTQ1IDQuNDk0NHptLTkuNjYwNy00LjEyNTRhNC40NzA4IDQuNDcwOCAwIDAgMS0uNTM0Ni0zLjAxMzdsLjE0Mi4wODUyIDQuNzgzIDIuNzU4MmEuNzcxMi43NzEyIDAgMCAwIC43ODA2IDBsNS44NDI4LTMuMzY4NXYyLjMzMjRhLjA4MDQuMDgwNCAwIDAgMS0uMDMzMi4wNjE1TDkuNzQgMTkuOTUwMmE0LjQ5OTIgNC40OTkyIDAgMCAxLTYuMTQwOC0xLjY0NjR6TTIuMzQwOCA3Ljg5NTZhNC40ODUgNC40ODUgMCAwIDEgMi4zNjU1LTEuOTcyOFYxMS42YS43NjY0Ljc2NjQgMCAwIDAgLjM4NzkuNjc2NWw1LjgxNDQgMy4zNTQzLTIuMDIwMSAxLjE2ODVhLjA3NTcuMDc1NyAwIDAgMS0uMDcxIDBsLTQuODMwMy0yLjc4NjVBNC41MDQgNC41MDQgMCAwIDEgMi4zNDA4IDcuODcyem0xNi41OTYzIDMuODU1OEwxMy4xMDM4IDguMzY0IDE1LjExOTIgNy4yYS4wNzU3LjA3NTcgMCAwIDEgLjA3MSAwbDQuODMwMyAyLjc5MTNhNC40OTQ0IDQuNDk0NCAwIDAgMS0uNjc2NSA4LjEwNDJ2LTUuNjc3MmEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3em0yLjAxMDctMy4wMjMxbC0uMTQyLS4wODUyLTQuNzczNS0yLjc4MThhLjc3NTkuNzc1OSAwIDAgMC0uNzg1NCAwTDkuNDA5IDkuMjI5N1Y2Ljg5NzRhLjA2NjIuMDY2MiAwIDAgMSAuMDI4NC0uMDYxNWw0LjgzMDMtMi43ODY2YTQuNDk5MiA0LjQ5OTIgMCAwIDEgNi42ODAyIDQuNjZ6TTguMzA2NSAxMi44NjNsLTIuMDItMS4xNjM4YS4wODA0LjA4MDQgMCAwIDEtLjAzOC0uMDU2N1Y2LjA3NDJhNC40OTkyIDQuNDk5MiAwIDAgMSA3LjM3NTctMy40NTM3bC0uMTQyLjA4MDVMOC43MDQgNS40NTlhLjc5NDguNzk0OCAwIDAgMC0uMzkyNy42ODEzem0xLjA5NzYtMi4zNjU0bDIuNjAyLTEuNDk5OCAyLjYwNjkgMS40OTk4djIuOTk5NGwtMi41OTc0IDEuNDk5Ny0yLjYwNjctMS40OTk3WiIvPjwvc3ZnPg%3D%3D" alt="Codex" />
-  <img src="https://img.shields.io/badge/Gemini%20CLI-snow?logo=googlegemini&logoColor=8E75B2" alt="Gemini CLI" />
+  <img src="https://img.shields.io/badge/Antigravity%20CLI-snow?logo=google&logoColor=4285F4" alt="Antigravity CLI" />
   <img src="https://img.shields.io/badge/Kimi%20Code-snow?logo=kimi&logoColor=000000" alt="Kimi Code" />
   <img src="https://img.shields.io/badge/Qwen%20Code-snow?logo=qwen&logoColor=6950EF" alt="Qwen Code" />
 </p>
@@ -38,7 +38,7 @@
   ｜
   <a href="工具总表.md">工具总表</a>
   ｜
-  <a href="https://x.com/qi9098">我的 X</a>
+  <a href="https://x.com/qi9098">作者的 X</a>
 </p>
 
 ## 先看这几篇
@@ -47,7 +47,7 @@
 
 | 想做什么 | 直达 | 你会拿到 |
 | --- | --- | --- |
-| 找 1 折海外 AI 会员差价 | [3.5 跨境差价](第3章/跨境差价.md) | Google One AI Ultra 原价 199.99 美元/月，前三个月 19.99 的真实差价、门槛和排查法 |
+| 排查海外 AI 会员跨区与渠道差价 | [3.5 跨境差价](第3章/跨境差价.md) | 网页直付、应用商店内购、跨区定价和分段优惠的核对清单（附 2026-11 Google AI Ultra 实测复盘） |
 | 零成本蹭显卡跑一次性任务 | [1.6 免费算力](第1章/免费算力.md) | 用 Google Colab 或魔搭免费 GPU 跑通批量转录等重任务，结果回存云盘 |
 | 零基础搭好第一个 AI Agent | [0.1 先装一个能动你电脑的 AI](第0章/准备.md) | 装好能读本地文件的 Agent，后面 27 篇都能直接复制提示词跑 |
 | 把日常记录变成每日复盘 | [1.1 把生活 AI 化](第1章/生活AI化.md) | 一个本地文件夹加随手记，AI 每天自动写日报 |
@@ -56,11 +56,15 @@
 
 ## 装进 Agent
 
-已经在用 Claude Code、Codex、Gemini CLI 这类 Agent，一行命令就能把整本书的思路装进去：
+已经在用 Claude Code、Codex、Antigravity CLI（agy）这类 Agent，两步把整本书的思路装进去：
+
+1. 安装 skill：
 
 ```bash
 npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto
 ```
+
+2. 在对话里直接说 “按孙宇晨的思路帮我想想”，再补充你的处境和预算，它会给出两三条路径和一个能反悔的小实验。
 
 <details>
 <summary>没装 Node.js，或者用网页版 AI</summary>
@@ -75,17 +79,17 @@ https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/
 
 ## 更多更新
 
-更多实时更新、实操资源和交流在我的 X：[@qi9098](https://x.com/qi9098)。
+更多实时更新、实操资源和交流见作者的 X：[@qi9098](https://x.com/qi9098)。
 
-想一起聊 AI 工具的，可以申请进我的 X 群：[wousp 的 AI 交流群](https://x.com/i/chat/group_join/g2060761523975270554/1zZ720v4C2)。要有 X 账号，点开后申请加入，我看到就批。
+想一起聊 AI 工具，可以申请加入作者的 X 交流群：[wousp 的 AI 交流群](https://x.com/i/chat/group_join/g2060761523975270554/1zZ720v4C2)。需要 X 账号，打开链接提交申请，作者审核后通过。
 
-若本书对你有帮助，请在页面右上角点个 Star :star: 支持一下，谢谢！
+觉得有用，欢迎在页面右上角点 Star。
 
 ## 赞助
 
 这本书免费看，现在还没有赞助方。位置先留在这里，以后放赞助方的名字、链接和一句介绍。
 
-> 想赞助的话，开一个[赞助咨询 issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=sponsor.yml)，说说你是谁、想放什么。issue 谁都看得到，不方便公开讲的，到 X 上找我 [@qi9098](https://x.com/qi9098)。现在先聊，不收钱。
+> 想赞助的话，开一个[赞助咨询 issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=sponsor.yml)，说说你是谁、想放什么。issue 谁都看得到，不方便公开讲的，到 X 上联系作者 [@qi9098](https://x.com/qi9098)。现在先聊，不收钱。
 
 赞助能换到的只有这一个位置。教程里推荐哪个工具、工具总表怎么排，照旧按好不好用来，跟谁赞助了没有关系。[AGENT.md](AGENT.md) 和 skill 里不放推广。
 

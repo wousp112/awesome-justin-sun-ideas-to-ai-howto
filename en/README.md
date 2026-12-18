@@ -10,13 +10,13 @@
 
 The Chinese edition is the source. This English edition covers the preface, the setup guide, and the guides most readers open first. The rest are listed below with a one-line summary and a link to the Chinese page. Your browser or your AI can translate those well enough to follow.
 
-Quotes on these pages are our translations. The original Chinese wording and the video timestamps are on the linked Chinese pages and in the full transcripts.
+Quotes on these pages are translated from the Chinese transcripts. The original Chinese wording and the video timestamps are on the linked Chinese pages and in the full transcripts.
 
 ## Who this is for
 
 You have used a chat AI such as ChatGPT, and you have not yet let an AI work on the files on your own computer. Start with [0.1](0.1-setup.md). You need a Mac or a Windows PC. You do not need to code.
 
-If you already use Claude Code, Codex or a similar agent, skip 0.1, pick a guide and paste its prompt.
+If you already use Claude Code, Codex, Antigravity CLI (`agy`) or a similar agent, skip 0.1, pick a guide and paste its prompt.
 
 ## How each guide works
 
@@ -24,7 +24,7 @@ If you already use Claude Code, Codex or a similar agent, skip 0.1, pick a guide
 - "What you end up with" shows a real output from running the prompt. People and source material in the examples are made up. The outputs are real.
 - "Let your AI set it up" is a prompt to paste into your agent.
 - "Step by step" is the same job done by hand.
-- "Tools" has two columns. "Recommended" is what we think works best. "Works in mainland China" needs no foreign phone number or card.
+- "Tools" has two columns. "Recommended" is what worked best in testing. "Works in mainland China" needs no foreign phone number or card.
 
 ## Install it into your agent
 

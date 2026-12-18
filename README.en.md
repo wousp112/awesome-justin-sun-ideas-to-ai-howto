@@ -19,7 +19,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Claude%20Code-snow?logo=claude&logoColor=D97757" alt="Claude Code" />
   <img src="https://img.shields.io/badge/Codex-snow?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BT3BlbkFJPC90aXRsZT48cGF0aCBkPSJNMjIuMjgxOSA5LjgyMTFhNS45ODQ3IDUuOTg0NyAwIDAgMC0uNTE1Ny00LjkxMDggNi4wNDYyIDYuMDQ2MiAwIDAgMC02LjUwOTgtMi45QTYuMDY1MSA2LjA2NTEgMCAwIDAgNC45ODA3IDQuMTgxOGE1Ljk4NDcgNS45ODQ3IDAgMCAwLTMuOTk3NyAyLjkgNi4wNDYyIDYuMDQ2MiAwIDAgMCAuNzQyNyA3LjA5NjYgNS45OCA1Ljk4IDAgMCAwIC41MTEgNC45MTA3IDYuMDUxIDYuMDUxIDAgMCAwIDYuNTE0NiAyLjkwMDFBNS45ODQ3IDUuOTg0NyAwIDAgMCAxMy4yNTk5IDI0YTYuMDU1NyA2LjA1NTcgMCAwIDAgNS43NzE4LTQuMjA1OCA1Ljk4OTQgNS45ODk0IDAgMCAwIDMuOTk3Ny0yLjkwMDEgNi4wNTU3IDYuMDU1NyAwIDAgMC0uNzQ3NS03LjA3Mjl6bS05LjAyMiAxMi42MDgxYTQuNDc1NSA0LjQ3NTUgMCAwIDEtMi44NzY0LTEuMDQwOGwuMTQxOS0uMDgwNCA0Ljc3ODMtMi43NTgyYS43OTQ4Ljc5NDggMCAwIDAgLjM5MjctLjY4MTN2LTYuNzM2OWwyLjAyIDEuMTY4NmEuMDcxLjA3MSAwIDAgMSAuMDM4LjA1MnY1LjU4MjZhNC41MDQgNC41MDQgMCAwIDEtNC40OTQ1IDQuNDk0NHptLTkuNjYwNy00LjEyNTRhNC40NzA4IDQuNDcwOCAwIDAgMS0uNTM0Ni0zLjAxMzdsLjE0Mi4wODUyIDQuNzgzIDIuNzU4MmEuNzcxMi43NzEyIDAgMCAwIC43ODA2IDBsNS44NDI4LTMuMzY4NXYyLjMzMjRhLjA4MDQuMDgwNCAwIDAgMS0uMDMzMi4wNjE1TDkuNzQgMTkuOTUwMmE0LjQ5OTIgNC40OTkyIDAgMCAxLTYuMTQwOC0xLjY0NjR6TTIuMzQwOCA3Ljg5NTZhNC40ODUgNC40ODUgMCAwIDEgMi4zNjU1LTEuOTcyOFYxMS42YS43NjY0Ljc2NjQgMCAwIDAgLjM4NzkuNjc2NWw1LjgxNDQgMy4zNTQzLTIuMDIwMSAxLjE2ODVhLjA3NTcuMDc1NyAwIDAgMS0uMDcxIDBsLTQuODMwMy0yLjc4NjVBNC41MDQgNC41MDQgMCAwIDEgMi4zNDA4IDcuODcyem0xNi41OTYzIDMuODU1OEwxMy4xMDM4IDguMzY0IDE1LjExOTIgNy4yYS4wNzU3LjA3NTcgMCAwIDEgLjA3MSAwbDQuODMwMyAyLjc5MTNhNC40OTQ0IDQuNDk0NCAwIDAgMS0uNjc2NSA4LjEwNDJ2LTUuNjc3MmEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3em0yLjAxMDctMy4wMjMxbC0uMTQyLS4wODUyLTQuNzczNS0yLjc4MThhLjc3NTkuNzc1OSAwIDAgMC0uNzg1NCAwTDkuNDA5IDkuMjI5N1Y2Ljg5NzRhLjA2NjIuMDY2MiAwIDAgMSAuMDI4NC0uMDYxNWw0LjgzMDMtMi43ODY2YTQuNDk5MiA0LjQ5OTIgMCAwIDEgNi42ODAyIDQuNjZ6TTguMzA2NSAxMi44NjNsLTIuMDItMS4xNjM4YS4wODA0LjA4MDQgMCAwIDEtLjAzOC0uMDU2N1Y2LjA3NDJhNC40OTkyIDQuNDk5MiAwIDAgMSA3LjM3NTctMy40NTM3bC0uMTQyLjA4MDVMOC43MDQgNS40NTlhLjc5NDguNzk0OCAwIDAgMC0uMzkyNy42ODEzem0xLjA5NzYtMi4zNjU0bDIuNjAyLTEuNDk5OCAyLjYwNjkgMS40OTk4djIuOTk5NGwtMi41OTc0IDEuNDk5Ny0yLjYwNjctMS40OTk3WiIvPjwvc3ZnPg%3D%3D" alt="Codex" />
-  <img src="https://img.shields.io/badge/Gemini%20CLI-snow?logo=googlegemini&logoColor=8E75B2" alt="Gemini CLI" />
+  <img src="https://img.shields.io/badge/Antigravity%20CLI-snow?logo=google&logoColor=4285F4" alt="Antigravity CLI" />
   <img src="https://img.shields.io/badge/Kimi%20Code-snow?logo=kimi&logoColor=000000" alt="Kimi Code" />
   <img src="https://img.shields.io/badge/Qwen%20Code-snow?logo=qwen&logoColor=6950EF" alt="Qwen Code" />
 </p>
@@ -33,7 +33,7 @@
   ｜
   <a href="工具总表.md">Tool table</a>
   ｜
-  <a href="https://x.com/qi9098">X (@qi9098)</a>
+  <a href="https://x.com/qi9098">Author on X</a>
 </p>
 
 ## Start here
@@ -42,7 +42,7 @@
 
 | If you want to | Open | You get |
 | --- | --- | --- |
-| Find a 90% off overseas AI plan | [3.5 Cross-border pricing](en/3.5-cross-border-pricing.md) | Google One AI Ultra lists at $199.99 a month. The real $19.99 intro price for three months, what it takes, and how to check |
+| Check regional and channel price gaps on AI plans | [3.5 Cross-border pricing](en/3.5-cross-border-pricing.md) | A checklist for web, app-store, regional and intro pricing, plus a 2026-11 Google AI Ultra field note |
 | Run a one-off heavy job on a free GPU | [1.6 Free compute](en/1.6-free-compute.md) | Batch transcription and similar jobs on Google Colab or ModelScope, results saved to your drive |
 | Set up your first agent from zero | [0.1 Install an AI that can work on your computer](en/0.1-setup.md) | An agent that reads local files, so every prompt in the book can be pasted and run |
 | Turn daily notes into a daily review | [1.1 Put your life on AI](en/1.1-ai-your-life.md) | One local folder plus quick notes, and an AI that writes the report |
@@ -50,15 +50,19 @@
 | Decide with three models | [1.3 Trust AI one hundred percent](en/1.3-trust-ai.md) | Three answers to one question, ordered from bold to cautious |
 | See all 27 guides | [English preface and contents](en/README.md#contents) | Five chapters, each guide with a one-line summary |
 
-Everything else is in Chinese for now: the other 19 guides, the [tool table](工具总表.md) with prices and mainland China access, the [mind map](思维导图.md), and both timestamped transcripts.
+Everything else is in Chinese for now: the other 22 guides, the [tool table](工具总表.md) with prices and mainland China access, the [mind map](思维导图.md), and all three timestamped transcripts.
 
 ## Install it into your agent
 
-If you use Claude Code, Codex or a similar agent, one command installs the book's approach:
+If you use Claude Code, Codex, Antigravity CLI (`agy`) or a similar agent:
+
+1. Install the skill:
 
 ```bash
 npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto
 ```
+
+2. Ask "help me think this through the Sun Xue way" with your situation and budget. It replies with two or three options and a reversible small experiment.
 
 No Node.js, or using a web chat AI: copy [AGENT.md](AGENT.md) into the chat, then describe your situation. It replies in your language.
 
@@ -70,11 +74,11 @@ No Node.js, or using a web chat AI: copy [AGENT.md](AGENT.md) into the chat, the
 | [The AI golden age: where should ordinary people bet?](https://www.youtube.com/watch?v=o9Jn__LGGI4) | William Joy (金明) | 47 min | Quantum risk to Bitcoin, US debt, AI applications, health data, his own positions |
 | [Beyond the controversy: the best way to evolve](https://www.youtube.com/watch?v=lFnc_92IeEI) | William Joy (金明) | 36 min | Part two of the same sitting. Learning from Buffett, Musk and Trump, deciding with Claude, his body-fat plan |
 
-All three transcripts were made with Gemini and spot-checked against the audio. Quotes on the English pages are our translations, so check the Chinese wording and the video before you cite them. Justin Sun's views and positions in the William Joy interview are his own. The guides teach you to record and review your own judgments. They do not tell you what to buy or sell.
+All three transcripts were made with Gemini and spot-checked against the audio. Quotes on the English pages are translated from the Chinese transcripts, so check the Chinese wording and the video before citing them. Justin Sun's views and positions in the William Joy interview are his own. The guides teach you to record and review your own judgments. They do not tell you what to buy or sell.
 
 ## Updates and contributing
 
-Updates and discussion are on X at [@qi9098](https://x.com/qi9098). If the book helps you, a star on this repo is appreciated.
+Updates and discussion are on the author's X at [@qi9098](https://x.com/qi9098), and in the author's X group [wousp AI group](https://x.com/i/chat/group_join/g2060761523975270554/1zZ720v4C2) (requires an X account and approval).
 
 Prices and links are rechecked on the first Monday of each month, following the [checklist](CHECKLIST.md). To report a wrong quote, timestamp, link or price, open a [correction issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=correction.yml). To suggest a tool, open a [tool issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=tool.yml). Writing rules are in [CONTRIBUTING](CONTRIBUTING.md) and changes are logged in [CHANGELOG](CHANGELOG.md), both in Chinese.
 
@@ -82,10 +86,10 @@ Prices and links are rechecked on the first Monday of each month, following the 
 
 The book is free to read and has no sponsors yet. This is where a sponsor's name, link and one-line description will go.
 
-> Want to sponsor it? Open a [sponsorship issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=sponsor.yml) and say who you are and what you'd like to show here. Issues are public, so for anything you'd rather not post in the open, find me on X at [@qi9098](https://x.com/qi9098). For now this is only a conversation, and no money is involved.
+> Want to sponsor it? Open a [sponsorship issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=sponsor.yml) and say who you are and what you'd like to show here. Issues are public, so for anything you'd rather not post in the open, reach the author on X at [@qi9098](https://x.com/qi9098). For now this is only a conversation, and no money is involved.
 
 This slot is the only thing a sponsor gets. Which tools the guides recommend and how the tool table is ordered still depend on how well the tools work. Nothing promotional goes into [AGENT.md](AGENT.md) or the skill.
 
 ## License
 
-Everything except the two transcripts is [CC BY 4.0](LICENSE). The interviews belong to their original creators.
+Everything except the three interview transcripts is [CC BY 4.0](LICENSE). The interviews belong to their original creators.
