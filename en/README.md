@@ -56,6 +56,7 @@ Chapter 1, Put AI into everything
 - [1.4 Only machine-readable things count](../第1章/机器读得懂.md). Your most used documents converted to Markdown.
 - [1.5 Let the machine verify](../第1章/让机器验证.md). A Lean proof written by AI and checked by the machine.
 - [1.6 Free compute](1.6-free-compute.md) EN. A one-off job on a free GPU, results saved to your drive.
+- [1.7 Use a different door for sensitive topics](../第1章/敏感话题换入口.md). A table of what you talk to AI about and which entry point each one gets.
 
 Chapter 2, Arm yourself with theory
 
@@ -75,6 +76,7 @@ Chapter 3, Opportunity
 - [3.4 Content and investing are not either-or](../第3章/内容和投资.md). Two folders, kept apart and compared now and then.
 - [3.5 Cross-border pricing](3.5-cross-border-pricing.md) EN. One real price gap you checked yourself, with its full cost.
 - [3.6 Find AI applications in data](../第3章/从数据找应用.md). A dataset nobody uses, and what you could do with it.
+- [3.7 Back your gut with numbers](../第3章/直觉配数据.md). One hunch, and three numbers with the pass and fail lines set in advance.
 
 Chapter 4, Body and freedom
 
@@ -89,11 +91,12 @@ Chapter 5, Placing bets
 - [5.1 From ignoring to watching closely](../第5章/密切关注.md). Signals for one long-term risk and the sources you subscribed to.
 - [5.2 Move coins to an address that has never signed](../第5章/币进掩体.md). Which of your Bitcoin addresses have exposed their public key.
 - [5.3 Bearish, and still not short](../第5章/判断日志.md). Views and positions logged separately and reviewed later.
+- [5.4 Attack yourself with each new model](../第5章/新模型先攻自己.md). A list of weak spots in how you hold crypto, rechecked whenever a new model comes out.
 
 Appendix
 
 - [Tool table](../工具总表.md), Chinese. Every tool in the book with price, mainland China access and the date it was last checked.
 - [Templates](../模板/README.md), Chinese.
-- Transcripts, Chinese, timestamped: [Alan Shao interview](../邵艾伦/全文.md), [William Joy interview, part one](../金明/全文.md) and [part two](../金明/下半场全文.md). How they were made is in [全文说明](../全文说明.md).
+- Transcripts, Chinese, timestamped: [Alan Shao interview](../邵艾伦/全文.md), [William Joy interview, part one](../金明/全文.md) and [part two](../金明/下半场全文.md). English original with Chinese translation: [Kevin Follonier interview](../Kevin/全文.md), still a draft. How they were made is in [全文说明](../全文说明.md).
 
 Chapter 5 covers positions and markets. Those views are Justin Sun's own. The guides there help you record, research and review. They do not tell you what to buy or sell.

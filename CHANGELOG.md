@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-20
+
+- 新增 Kevin 那期，When Shift Happens 第 199 期，75 分 48 秒，英文。放了[全文](Kevin/全文.md)和[精华](Kevin/精华.md)。全文是英文原话加中文译文，已用 agy（`gemini-helium-medium`）全量转写核清原标 21 处待核。怎么整理的写在[全文说明](全文说明.md)里。
+- 照这期新写三节：[1.7 敏感的事换个入口](第1章/敏感话题换入口.md)、[3.7 直觉配上数据](第3章/直觉配数据.md)、[5.4 新模型出来，先拿来攻自己](第5章/新模型先攻自己.md)。三章的小结顺延成 1.8、3.8 和 5.5，全书从 27 篇变成 30 篇。三节「做完是这样」的示例是用全新会话（`agy --model gemini-helium-medium -p`）照提示词真跑出来的。
+- [AGENT.md](AGENT.md) 和 skill 加了这期的五条观点。思维导图的文字版加了这期，两张图片还没重画。工具总表加了 Claude API、AWS Bedrock、Ollama、LM Studio、百度指数、Revoke.cash 六行，数据保存和价格照官方页面核到 2026-12-18。
+- 英文首页和英文目录加了这期访谈和三节新教程的一句话介绍。
+
 ## 2026-12-18
 
 - 全仓将残留的 Gemini CLI 入口与徽章替换为 Antigravity CLI（命令 `agy`）。[0.1](第0章/准备.md) 与 [en/0.1](en/0.1-setup.md) 补齐 `agy` 与 Kimi Code 安装命令、登录查额步骤以及 `agy 1.6.0` 本机实跑输出，[1.6](第1章/免费算力.md) 与 [en/1.6](en/1.6-free-compute.md) 补上本机 `agy` 分段转写做法（16 kHz 单声道 WAV、5 分钟切片、默认 `gemini-4-hydrogen-medium` 与只读文件工具）。
