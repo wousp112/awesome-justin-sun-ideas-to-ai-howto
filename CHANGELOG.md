@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-21
+
+- 两周资源维护：按仓库 CI 的规则扫描 110 个 Markdown 文件里的 140 个外链（排除 YouTube、X 和 Twitter），没有发现真失效的链接。
+- 核对[工具总表](工具总表.md)中未在 12-18 复核的部分工具官网页面，更新了 5 行的价格或收费模式并把核实日期改为 12-21：ADPList（2026-12-08 起学员首次预约需开 ADPList Verified，$5.70/月按年付 $68.40，导师免费）、ChatHub（Pro 和 Unlimited 档月付与年付价格）、OpenRouter（25+ 免费模型无平台费，Standard 充值 5.5%，Business 8%）、Nomads.com（城市页限量免费，页面标一次性会员 $1 起）、Wise Business（汇款 0.23% 起）。另复核 Arena、秘塔 AI 搜索、Forage 仍保持免费并更新核实日期。
+
 ## 2026-12-20
 
 - 新增 Kevin 那期，When Shift Happens 第 199 期，75 分 48 秒，英文。放了[全文](Kevin/全文.md)和[精华](Kevin/精华.md)。全文是英文原话加中文译文，已用 agy（`gemini-helium-medium`）全量转写核清原标 21 处待核。怎么整理的写在[全文说明](全文说明.md)里。
