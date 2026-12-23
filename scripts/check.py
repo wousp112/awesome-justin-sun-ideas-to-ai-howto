@@ -223,8 +223,8 @@ def check_quotes():
                     rows = transcript(video).rows
                     if t > rows[-1]["t"] + 60:
                         report("原话", path, n, f"{m[2]} 超出了视频长度")
-                    elif is_highlights(path) and min(abs(r["t"] - t) for r in rows) > 3:
-                        report("原话", path, n, f"{m[2]} 在全文里没有对应的发言")
+                    elif is_highlights(path) and all(r["t"] != t for r in rows):
+                        report("原话", path, n, f"{m[2]} 不是全文里任何一条发言的开头")
             if is_transcript(path):
                 continue
             if not line.startswith(">"):
@@ -308,7 +308,7 @@ def check_counts():
         (n + r"篇(?:照着|教程|都|AI)", len(guides()), "教程篇数"),
         (r"章\s?" + n + r"节", len(guides()), "教程篇数"),
         (n + r"份(?:带时间戳的?)?全文", len(TRANSCRIPTS), "全文份数"),
-        (n + r"期(?:访谈|的 全文)", len(INTERVIEWS), "访谈期数"),
+        (n + r"期长?访谈", len(INTERVIEWS), "访谈期数"),
         (r"分" + n + r"章", len(chapters), "章数"),
         (w + r"(?:AI how-tos|guides)\b", len(guides()), "教程篇数"),
         (w + r"Chinese transcripts", zh_transcripts, "中文全文份数"),
@@ -322,7 +322,7 @@ def check_counts():
             for pattern, want, what in rules:
                 for m in re.finditer(pattern, line, re.I):
                     got = number(m[1])
-                    if line[max(0, m.start() - 1):m.start()] in ("前", "第", "这", "那"):
+                    if line[max(0, m.start() - 1):m.start()] in ("前", "第"):
                         continue
                     expect = want
                     if re.search(r"other $", line[:m.start()]):
