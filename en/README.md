@@ -97,6 +97,6 @@ Appendix
 
 - [Tool table](../工具总表.md), Chinese. Every tool in the book with price, mainland China access and the date it was last checked.
 - [Templates](../模板/README.md), Chinese.
-- Transcripts, Chinese, timestamped: [Alan Shao interview](../邵艾伦/全文.md), [William Joy interview, part one](../金明/全文.md) and [part two](../金明/下半场全文.md). English original with Chinese translation: [Kevin Follonier interview](../Kevin/全文.md), still a draft. How they were made is in [全文说明](../全文说明.md).
+- Transcripts, Chinese, timestamped: [Alan Shao interview](../邵艾伦/全文.md), [William Joy interview, part one](../金明/全文.md) and [part two](../金明/下半场全文.md). English original with Chinese translation, checked against the audio: [Kevin Follonier interview](../Kevin/全文.md). How they were made is in [全文说明](../全文说明.md).
 
 Chapter 5 covers positions and markets. Those views are Justin Sun's own. The guides there help you record, research and review. They do not tell you what to buy or sell.
