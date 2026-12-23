@@ -422,6 +422,11 @@ def check_links():
                     used.add(dest)
                 if anchor and dest.endswith(".md") and anchor.lower() not in {a.lower() for a in anchors(dest)}:
                     report("链接", path, n, f"锚点不存在：{target}")
+    for f in files:
+        if re.match(r"\.github/ISSUE_TEMPLATE/(?!config\.).*\.yml$", f):
+            m = re.search(r"^name: *(.*)$", read(f), re.M)
+            if not m or len(m[1].strip()) < 3:
+                report("链接", f, 1, "issue 模板的 name 不到 3 个字，GitHub 会当成无效模板")
     images = [f for f in files if re.search(r"\.(png|jpe?g|gif|svg|webp)$", f, re.I)]
     for f in sorted(images):
         if f not in used:

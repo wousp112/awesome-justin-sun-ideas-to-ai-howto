@@ -8,7 +8,7 @@
 - 新增 [scripts/check.py](scripts/check.py)，核对原话和时间点、篇数、站内链接和图片、教程栏目、目录和上下页，每次推送自动跑。引原话的规矩写进了 [CONTRIBUTING](CONTRIBUTING.md)。
 - 思维导图的两张图加上了 Kevin 那期，以后用 [scripts/mindmap.py](scripts/mindmap.py) 重画。
 - [LICENSE](LICENSE) 换成 CC BY 4.0 的标准全文，授权没有变，四份访谈全文照旧不在里面，名单见 [NOTICE](NOTICE.md)。
-- 头图和思维导图压小了，仓库里的文件从 3.5 MB 降到 2.4 MB。以前的 `精华.md` 地址补了一个跳转页，加了 PR 模板，巡检清单改成每两周一次。
+- 头图和思维导图压小了，仓库里的文件从 3.5 MB 降到 2.4 MB。以前的 `精华.md` 地址补了一个跳转页，加了 PR 模板，巡检清单改成每两周一次。纠错 issue 的模板以前名字太短，GitHub 不认，现在能用了。
 
 ## 2026-12-21
 
