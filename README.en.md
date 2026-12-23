@@ -61,7 +61,7 @@ Give your AI the ideas from the whole book and ask for advice the Sun Xue way. P
 https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/main/AGENT.md
 ```
 
-- A command-line agent such as the ones below: run this in a terminal and pick the agent you use.
+- A command-line agent such as the ones below: if you have [Node.js](https://nodejs.org/en), run this in a terminal and pick the agent you use. Without Node.js, use the first way.
 
 ```bash
 npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto
@@ -146,7 +146,7 @@ npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto/skills/justin-sun-i
 | [Beyond the controversy: the best way to evolve](https://www.youtube.com/watch?v=lFnc_92IeEI) | William Joy (金明) | 36 min | Part two of the same interview. Learning from Buffett, Musk and Trump, deciding with Claude, his body-fat plan |
 | [Crypto Billionaire Justin Sun: “I Own NOTHING but Crypto!”](https://www.youtube.com/watch?v=Iwz8DRbwtR8) | [Kevin Follonier @KevinWSHPod](https://x.com/KevinWSHPod), When Shift Happens E199 | 75 min, English | The banana, the Buffett lunch, why TRON carries so much USDT, staying 100% in crypto, DeFi security, asking Claude |
 
-The full transcripts have a timestamp on every line: [Alan Shao](邵艾伦/全文.md), [William Joy part one](金明/全文.md), [part two](金明/下半场全文.md) and [When Shift Happens](Kevin/全文.md). The first three are in Chinese only. The last one keeps the English original next to the Chinese translation.
+The full transcripts show the time on every line, and the contents table at the top links into the video: [Alan Shao](邵艾伦/全文.md), [William Joy part one](金明/全文.md), [part two](金明/下半场全文.md) and [When Shift Happens](Kevin/全文.md). The first three are in Chinese only. The last one keeps the English original next to the Chinese translation.
 
 The Chinese transcripts were made with Gemini and spot-checked against the audio. The When Shift Happens transcript started from YouTube's auto captions and was then checked against the full audio. Quotes from the Chinese interviews are translated, so check the Chinese wording and the video before citing them. The positions he describes are his own. The guides teach you to record and review your own judgments, and they do not tell you what to buy or sell.
 

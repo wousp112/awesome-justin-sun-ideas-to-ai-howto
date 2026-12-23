@@ -27,6 +27,9 @@ jobs:
           args: >-
             --no-progress
             --accept '200..=299,403,429'
+            --timeout 40
+            --max-retries 5
+            --retry-wait-time 5
             --exclude 'youtube\.com|youtu\.be|x\.com|twitter\.com'
             --exclude '^https://(github\.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/(blob|tree|raw)|raw\.githubusercontent\.com/wousp112/awesome-justin-sun-ideas-to-ai-howto)/main/'
             '**/*.md'
