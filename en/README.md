@@ -8,7 +8,7 @@
 
 "Sun Xue" (孙学) is Justin Sun's name for his own way of thinking. He describes it as an operating system upgrade for your brain. This book takes the parts you can act on and turns each one into an AI how-to you can follow.
 
-The Chinese edition is the source. This English edition covers the preface, the setup guide, and the guides most readers open first. The rest are listed below with a one-line summary and a link to the Chinese page. Your browser or your AI can translate those well enough to follow.
+The Chinese edition is the source. Six pages are in English: 0.1, 1.1, 1.2, 1.3, 1.6 and 3.5. The other 25 guides are in Chinese only. They are listed below with a one-line summary and a link to the Chinese page, and your browser or your AI can translate them well enough to follow.
 
 Quotes on these pages are translated from the Chinese transcripts. The original Chinese wording and the video timestamps are on the linked Chinese pages and in the full transcripts.
 
