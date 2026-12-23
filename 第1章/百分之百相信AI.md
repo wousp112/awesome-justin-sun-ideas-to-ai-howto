@@ -7,7 +7,7 @@
 
 有些事会拖很久，要不要换工作，要不要开始做内容，想来想去还是停在原地。
 
-孙宇晨说他现在让 AI 当掌舵者，Claude 说什么他就执行。至于怎么问，他讲得挺具体：“你可以问一下Claude，问一下……OpenAI o1，问一下比如GLM，三个，可以了”（[00:18:10](https://www.youtube.com/watch?v=0Z-vhBvBmUY&t=1090s)）。
+孙宇晨说他现在让 AI 当掌舵者，Claude 说什么他就执行。至于怎么问，他讲得挺具体：“你可以问一下Claude，问一下……OpenAI o1，问一下比如GLM，三个，可以了”（[00:18:29](https://www.youtube.com/watch?v=0Z-vhBvBmUY&t=1109s)）。
 
 问完怎么挑，他也说了，“给你出上中下三策，取其中即可”（[00:18:40](https://www.youtube.com/watch?v=0Z-vhBvBmUY&t=1120s)）。下面用一个具体练习来试试这个思路。同一个问题问三个模型，把回答按大胆到保守排好，先试试中间那个方案，做完记下结果。
 

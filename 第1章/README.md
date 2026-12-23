@@ -6,7 +6,7 @@
 
 > 什么东西你就先做一个 AI 化。
 >
-> 孙宇晨，[邵艾伦那期 00:10:50](https://www.youtube.com/watch?v=0Z-vhBvBmUY&t=650s)
+> 孙宇晨，[邵艾伦那期 00:10:43](https://www.youtube.com/watch?v=0Z-vhBvBmUY&t=643s)
 
 ## 本章内容
 

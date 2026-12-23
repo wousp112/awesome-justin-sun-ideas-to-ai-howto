@@ -4,7 +4,7 @@
 
 > "The best thing about Sun Xue is that it installs at zero cost. It's like AI: you distill the skill and install it."
 >
-> Justin Sun, [William Joy interview 25:41](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=1541s)
+> Justin Sun, [William Joy interview 25:34](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=1534s)
 
 "Sun Xue" (孙学) is Justin Sun's name for his own way of thinking. He describes it as an operating system upgrade for your brain. This book takes the parts you can act on and turns each one into an AI how-to you can follow.
 
