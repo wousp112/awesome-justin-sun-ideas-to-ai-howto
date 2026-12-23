@@ -34,7 +34,7 @@
 
 这个仓库把其中能动手的部分写成 30 篇教程。每篇先放他的原话和视频时间点，再给一段能直接复制给 AI 的提示词，后面是一步步的手动做法。不会写代码也能照着做。
 
-下面两张图照真实运行的记录画的，点开就是那一篇。
+下面两张图是照真实运行的记录画的，点开就是那一篇。
 
 <p align="center">
   <a href="第1章/生活AI化.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo1_dark.gif"><img src="assets/demo1.gif" width="395" alt="1.1 把生活 AI 化：发一段提示词，AI 建好文件夹，再把随手记写成日报"></picture></a>
@@ -43,14 +43,14 @@
 
 ## 先看这几篇
 
-| 想做什么 | 打开 | 做完会有 |
+| 想做什么 | 看哪篇 | 结果 |
 | --- | --- | --- |
 | 把每天的随手记和照片变成日报 | [1.1 把生活 AI 化](第1章/生活AI化.md) | 一个存资料的文件夹，说一句 “写日报” 就出一份日报 |
 | 先看看全书讲什么 | [前言和目录](前言.md) | 五章 30 节，哪节讲什么一页看完 |
 | 不花钱，先甩掉一件重复的活 | [1.2 没钱也能开始](第1章/没钱也能开始.md) | 一份流程文件，以后说一句话 AI 就照着做 |
 | 装好第一个能动电脑文件的 AI | [0.1 先装一个能动你电脑的 AI](第0章/准备.md) | 一个能读写本地文件的 Agent，后面每篇的提示词都能直接用 |
 | 挑工具，看价格和国内能不能用 | [工具总表](工具总表.md) | 每个工具的价格、国内能不能直接用、哪天核实的 |
-| 一件事拖着定不下来 | [1.3 百分之百相信 AI](第1章/百分之百相信AI.md) | 三个模型的回答从大胆到保守排好，先试中间那个 |
+| 给拖着没定的事拿个主意 | [1.3 百分之百相信 AI](第1章/百分之百相信AI.md) | 三个模型的回答从大胆到保守排好，先试中间那个 |
 | 没有显卡，想转录一批录音 | [1.6 免费算力](第1章/免费算力.md) | 每个录音一份文字稿，用 Colab 或魔搭的免费显卡跑 |
 
 ## 装进 Agent
@@ -122,15 +122,15 @@ npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto
 
 </details>
 
-### 装不上的时候
+### 安装遇到问题
 
-- 卡在下载，或者提示 `Clone timed out`：换成下面这个地址，它只下载 skill 那个文件夹。
+- 卡在下载，或者提示 `Clone timed out`：换成下面这一行，它只下载 skill 那个文件夹。
 
 ```bash
 npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto/skills/justin-sun-ideas
 ```
 
-- 没装 Node.js，或者用网页版 AI：把 [AGENT.md](AGENT.md) 整个复制给它，再说处境。能联网的 AI 可以直接读这个地址。
+- 没装 Node.js，或者用网页版 AI：[AGENT.md](AGENT.md) 是写给 AI 的说明，内容和 skill 一样，整个复制给它，再说处境。能联网的 AI 可以直接读这个地址。
 
 ```text
 https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/main/AGENT.md
@@ -140,7 +140,7 @@ https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/
 
 ## 访谈全文
 
-教程里的原话都出自这三期访谈。全文每句带时间，点时间跳到视频，也能整份丢给 AI 问。
+教程里的原话都出自这三期访谈。全文每句带时间，点时间跳到视频，也能整份发给 AI 提问。
 
 - [邵艾伦那期](邵艾伦/README.md)，4 小时 22 分钟。用 AI 过日子，找商机，身体和自由。[全文](邵艾伦/全文.md)，[精华 15 条](邵艾伦/精华.md)
 - [金明那期](金明/README.md)上半场，47 分钟。比特币的量子风险，仓位，AI 产业链。[全文](金明/全文.md)，[精华 16 条](金明/精华.md)
@@ -151,7 +151,7 @@ https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/
 
 ## 更新和交流
 
-每两周照[巡检清单](CHECKLIST.md)核一遍价格和链接，改了什么记在 [CHANGELOG](CHANGELOG.md)。
+每两周照[巡检清单](CHECKLIST.md)核一遍价格和链接，改了什么记在[更新记录](CHANGELOG.md)。
 
 平时的更新和实操资源发在作者的 X：[@qi9098](https://x.com/qi9098)。想一起聊 AI 工具，可以申请加入作者的 X 交流群：[wousp 的 AI 交流群](https://x.com/i/chat/group_join/g2060761523975270554/1zZ720v4C2)。需要 X 账号，打开链接提交申请，作者审核后通过。
 
@@ -169,14 +169,14 @@ https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/
 
 原话、时间点、链接或价格不对，开一个[纠错 issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=correction.yml)。想推荐工具，开一个[推荐工具 issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=tool.yml)，写清它对应哪篇教程的哪一步、多少钱、国内能不能用。想直接改，写法和提交方式见 [CONTRIBUTING](CONTRIBUTING.md)。
 
-感谢[每一位撰稿人](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/graphs/contributors)：
+感谢[每一位贡献者](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/graphs/contributors)：
 
 <p align="left">
     <a href="https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/graphs/contributors">
-        <img src="https://contrib.rocks/image?repo=wousp112/awesome-justin-sun-ideas-to-ai-howto" alt="在 GitHub 上看撰稿人名单" />
+        <img src="https://contrib.rocks/image?repo=wousp112/awesome-justin-sun-ideas-to-ai-howto" alt="在 GitHub 上看贡献者名单" />
     </a>
 </p>
 
-## License
+## 许可证
 
 除访谈全文外，本仓库的文字、图片和提示词采用 [CC BY 4.0](LICENSE) 授权，访谈内容版权归原作者。哪些文件不在授权里，见[授权范围](NOTICE.md)。

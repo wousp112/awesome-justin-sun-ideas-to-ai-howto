@@ -32,21 +32,21 @@
 
 Justin Sun is the founder of TRON. In three long interviews he explains how he runs his life with AI, how he looks for opportunities, and how he handles money and health. He calls this way of thinking Sun Xue (孙学, roughly "Sun studies"). He says its best feature is that it installs at zero cost, like distilling a skill into an AI ([00:25:41](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=1541s), in Chinese).
 
-This repo turns the parts you can act on into 30 AI how-tos. Each one starts with his original quote and a video timestamp, then gives you a prompt to paste into your agent, then the same job as manual steps. You don't need to write code.
+This repo turns the parts you can act on into 30 AI how-tos. Each one starts with his original quote and a video timestamp, then gives you a prompt to paste into your AI agent, followed by manual steps for the same task. You don't need to write code.
 
-The Chinese edition is the source. Six pages are translated so far, and they are the ones linked below.
+The Chinese edition is the source. The setup page and guides 1.1, 1.2, 1.3, 1.6 and 3.5 are translated so far, all linked below.
 
 ## Start here
 
-| If you want to | Open | You end up with |
+| Goal | Page | Result |
 | --- | --- | --- |
 | Turn quick notes and photos into a daily review | [1.1 Put your life on AI](en/1.1-ai-your-life.md) | One local folder, and an AI that writes the report when you ask |
 | See what the whole book covers | [English preface and contents](en/README.md) | Five chapters, each guide with a one-line summary |
 | Hand off one repetitive chore for free | [1.2 You can start with no money](en/1.2-start-with-no-money.md) | A workflow file your AI follows from then on |
-| Set up your first agent from zero | [0.1 Install an AI that can work on your computer](en/0.1-setup.md) | An agent that reads and writes local files, so every prompt in the book works |
+| Set up your first agent from scratch | [0.1 Install an AI that can work on your computer](en/0.1-setup.md) | An agent that reads and writes local files, so every prompt in the book works |
 | Pick a tool by price | [Tool table](工具总表.md), in Chinese | Price, access from mainland China, and the date each row was checked |
 | Settle something you keep putting off | [1.3 Trust AI one hundred percent](en/1.3-trust-ai.md) | Three models' answers, ordered from bold to cautious |
-| Transcribe a pile of recordings without a GPU | [1.6 Free compute](en/1.6-free-compute.md) | One transcript per recording, run on a free Google Colab or ModelScope GPU |
+| Transcribe a pile of recordings without a GPU | [1.6 Free compute](en/1.6-free-compute.md) | One transcript per recording, made on a free Google Colab or ModelScope GPU |
 | Compare AI plan prices across regions and channels | [3.5 Cross-border pricing](en/3.5-cross-border-pricing.md) | A checklist for web, app-store, regional and intro pricing |
 
 The other 25 guides, the [mind map](思维导图.md) and the notes on each interview are in Chinese for now.
@@ -78,7 +78,7 @@ I'm bored and wonder if I should leave the industry.
 I have about 5 hours a week and no savings to burn.
 ```
 
-3. It puts two or three options in a table, recommends one with the quotes and timestamps it relied on, and gives you a small experiment you can back out of. When you've tried it, post the result in the same chat and let it adjust.
+3. It puts two or three options in a table, recommends one with the quotes and timestamps it relied on, and gives you a small, reversible experiment. When you've tried it, post the result in the same chat so it can adjust the plan.
 
 <details>
 <summary>See a real answer</summary>
@@ -121,15 +121,15 @@ To back out, just stop. You haven't resigned or spent anything.
 
 </details>
 
-### If the install fails
+### Troubleshooting
 
-- Stuck downloading, or `Clone timed out`: use this address instead. It only downloads the skill folder.
+- Stuck downloading, or `Clone timed out`: run this instead. It only downloads the skill folder.
 
 ```bash
 npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto/skills/justin-sun-ideas
 ```
 
-- No Node.js, or you use a web chat AI: paste all of [AGENT.md](AGENT.md) into the chat, then describe your situation. An AI with web access can read this address directly.
+- No Node.js, or you use a web chat AI: paste all of [AGENT.md](AGENT.md) into the chat, then describe your situation. An AI with web access can read this URL directly.
 
 ```text
 https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/main/AGENT.md
@@ -143,18 +143,18 @@ https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/
 | --- | --- | --- | --- |
 | [How young people can win in the AI era](https://www.youtube.com/watch?v=0Z-vhBvBmUY) | [Alan Shao @AlanShao111](https://x.com/AlanShao111) | 4 h 22 min | Using AI in daily life, cross-border pricing, free compute, health, freedom |
 | [The AI golden age: where should ordinary people bet?](https://www.youtube.com/watch?v=o9Jn__LGGI4) | William Joy (金明) | 47 min | Quantum risk to Bitcoin, US debt, AI applications, health data, his own positions |
-| [Beyond the controversy: the best way to evolve](https://www.youtube.com/watch?v=lFnc_92IeEI) | William Joy (金明) | 36 min | Part two of the same sitting. Learning from Buffett, Musk and Trump, deciding with Claude, his body-fat plan |
-| [Crypto Billionaire Justin Sun: “I Own NOTHING but Crypto!”](https://www.youtube.com/watch?v=Iwz8DRbwtR8) | [Kevin Follonier @KevinWSHPod](https://x.com/KevinWSHPod), When Shift Happens E199 | 75 min, English | The banana, the Buffett lunch, why Tron carries so much USDT, staying 100% in crypto, DeFi security, asking Claude |
+| [Beyond the controversy: the best way to evolve](https://www.youtube.com/watch?v=lFnc_92IeEI) | William Joy (金明) | 36 min | Part two of the same interview. Learning from Buffett, Musk and Trump, deciding with Claude, his body-fat plan |
+| [Crypto Billionaire Justin Sun: “I Own NOTHING but Crypto!”](https://www.youtube.com/watch?v=Iwz8DRbwtR8) | [Kevin Follonier @KevinWSHPod](https://x.com/KevinWSHPod), When Shift Happens E199 | 75 min, English | The banana, the Buffett lunch, why TRON carries so much USDT, staying 100% in crypto, DeFi security, asking Claude |
 
 The full transcripts have a timestamp on every line: [Alan Shao](邵艾伦/全文.md), [William Joy part one](金明/全文.md), [part two](金明/下半场全文.md) and [When Shift Happens](Kevin/全文.md). The first three are in Chinese. The last one keeps the English original next to the Chinese translation.
 
-The Chinese transcripts were made with Gemini and spot-checked against the audio. The When Shift Happens transcript started from YouTube's auto captions and was then checked against the full audio. Quotes on the English pages are translated, so check the Chinese wording and the video before citing them. The positions he describes are his own. The guides teach you to record and review your own judgments, and they do not tell you what to buy or sell.
+The Chinese transcripts were made with Gemini and spot-checked against the audio. The When Shift Happens transcript started from YouTube's auto captions and was then checked against the full audio. Quotes from the Chinese interviews are translated, so check the Chinese wording and the video before citing them. The positions he describes are his own. The guides teach you to record and review your own judgments, and they do not tell you what to buy or sell.
 
 ## Updates and contributing
 
 Prices and links are rechecked every two weeks, following the [checklist](CHECKLIST.md). Changes are logged in [CHANGELOG](CHANGELOG.md), in Chinese.
 
-Updates and discussion are on the author's X at [@qi9098](https://x.com/qi9098), and in the author's X group [wousp AI group](https://x.com/i/chat/group_join/g2060761523975270554/1zZ720v4C2) (requires an X account and approval).
+Updates and discussion are on the author's X at [@qi9098](https://x.com/qi9098), and in the [wousp AI group](https://x.com/i/chat/group_join/g2060761523975270554/1zZ720v4C2) on X (requires an X account and approval).
 
 To report a wrong quote, timestamp, link or price, open a [correction issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=correction.yml). To suggest a tool, open a [tool issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=tool.yml). Writing rules are in [CONTRIBUTING](CONTRIBUTING.md), in Chinese.
 
