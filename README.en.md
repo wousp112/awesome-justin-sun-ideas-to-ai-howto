@@ -47,7 +47,7 @@ The Chinese edition is the source. The setup page and guides 1.1, 1.2, 1.3, 1.6 
 | Pick a tool by price | [Tool table](工具总表.md), in Chinese | Price, access from mainland China, and the date each row was checked |
 | Settle something you keep putting off | [1.3 Trust AI one hundred percent](en/1.3-trust-ai.md) | Three models' answers, ordered from bold to cautious |
 | Transcribe a pile of recordings without a GPU | [1.6 Free compute](en/1.6-free-compute.md) | One transcript per recording, made on a free Google Colab or ModelScope GPU |
-| Compare AI plan prices across regions and channels | [3.5 Cross-border pricing](en/3.5-cross-border-pricing.md) | A checklist for web, app-store, regional and intro pricing |
+| Pay less for a membership you already have | [3.5 Cross-border pricing](en/3.5-cross-border-pricing.md) | One table with website, app, yearly and regional prices, and what the terms allow |
 
 The other 25 guides, the [mind map](思维导图.md) and the notes on each interview are in Chinese for now.
 
