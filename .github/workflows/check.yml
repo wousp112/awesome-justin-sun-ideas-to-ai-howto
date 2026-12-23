@@ -17,6 +17,7 @@ permissions:
 
 jobs:
   links:
+    # 万里汇这类国内网站从 GitHub 的机器访问很慢，超时放宽到 40 秒，重试 5 次。
     # 指向本仓库 main 分支的链接由 scripts/check.py 照本地文件核对，新文件合并前线上还没有。
     name: 链接能不能打开
     runs-on: ubuntu-latest
