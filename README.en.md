@@ -93,4 +93,4 @@ This slot is the only thing a sponsor gets. Which tools the guides recommend and
 
 ## License
 
-Everything except the interview transcripts is [CC BY 4.0](LICENSE). The interviews belong to their original creators.
+Everything except the interview transcripts is [CC BY 4.0](LICENSE). The interviews belong to their original creators. [NOTICE](NOTICE.md) lists the files that are not covered.

@@ -112,4 +112,4 @@ https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/
 
 ## License
 
-除访谈全文外，本仓库的文字、图片和提示词采用 [CC BY 4.0](LICENSE) 授权。访谈内容版权归原作者。
+除访谈全文外，本仓库的文字、图片和提示词采用 [CC BY 4.0](LICENSE) 授权，访谈内容版权归原作者。哪些文件不在授权里，见[授权范围](NOTICE.md)。
