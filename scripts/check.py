@@ -500,9 +500,16 @@ def check_structure():
             if name == "给 AI 的提示词" and "```" not in "\n".join(read(path).split("\n")[at[0]:end]):
                 report("结构", path, at[0], "这一块里没有能复制的提示词")
             if name == "手动步骤":
-                steps = [int(m[1]) for l in body if (m := re.match(r"(\d+)\. ", l))]
-                if not steps or steps != list(range(1, len(steps) + 1)):
-                    report("结构", path, at[0], f"步骤编号不连续：{steps}")
+                # 有 ### 小标题的（比如 1.6 分国内和海外两条路），每个小标题下面各自从 1 编号。
+                routes = [[]]
+                for l in body:
+                    if l.startswith("### "):
+                        routes.append([])
+                    elif m := re.match(r"(\d+)\. ", l):
+                        routes[-1].append(int(m[1]))
+                routes = [r for r in routes if r]
+                if not routes or any(r != list(range(1, len(r) + 1)) for r in routes):
+                    report("结构", path, at[0], f"步骤编号不连续：{routes}")
             if name == "工具表" and not any(l.startswith("|") for l in body):
                 report("结构", path, at[0], "这一块里没有表格")
     return f"{len(guides())} 篇教程"
