@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=26&duration=3500&pause=2000&color=E0AE45&center=true&vCenter=true&random=false&width=380&height=60&lines=%E5%AD%99%E5%AD%A6%EF%BC%8C%E9%9B%B6%E6%88%90%E6%9C%AC%E5%AE%89%E8%A3%85"><img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=26&duration=3500&pause=2000&color=B07A10&center=true&vCenter=true&random=false&width=380&height=60&lines=%E5%AD%99%E5%AD%A6%EF%BC%8C%E9%9B%B6%E6%88%90%E6%9C%AC%E5%AE%89%E8%A3%85" alt="孙学，零成本安装" /></picture>
-  </br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title_dark.svg"><img src="assets/title.svg" alt="孙学，零成本安装"></picture>
+  <br>
   原话可查、照着做就有结果的 AI 高 ROI 实战手册
 </p>
 
@@ -14,19 +14,6 @@
     <img src="assets/btn_read.svg" height="45" alt="开始阅读"></a>
   <a href="#装进-agent">
     <img src="assets/btn_agent.svg" height="45" alt="装进 Agent"></a>
-</p>
-
-<p align="center">
-  <a href="第1章/生活AI化.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo1_dark.gif"><img src="assets/demo1.gif" width="395" alt="生活 AI 化示例，按一次真实运行的记录重排的动图"></picture></a>
-  <a href="第1章/百分之百相信AI.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo2_dark.gif"><img src="assets/demo2.gif" width="395" alt="多模型对比示例，三份回答是真问来的"></picture></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude%20Code-snow?logo=claude&logoColor=D97757" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Codex-snow?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BT3BlbkFJPC90aXRsZT48cGF0aCBkPSJNMjIuMjgxOSA5LjgyMTFhNS45ODQ3IDUuOTg0NyAwIDAgMC0uNTE1Ny00LjkxMDggNi4wNDYyIDYuMDQ2MiAwIDAgMC02LjUwOTgtMi45QTYuMDY1MSA2LjA2NTEgMCAwIDAgNC45ODA3IDQuMTgxOGE1Ljk4NDcgNS45ODQ3IDAgMCAwLTMuOTk3NyAyLjkgNi4wNDYyIDYuMDQ2MiAwIDAgMCAuNzQyNyA3LjA5NjYgNS45OCA1Ljk4IDAgMCAwIC41MTEgNC45MTA3IDYuMDUxIDYuMDUxIDAgMCAwIDYuNTE0NiAyLjkwMDFBNS45ODQ3IDUuOTg0NyAwIDAgMCAxMy4yNTk5IDI0YTYuMDU1NyA2LjA1NTcgMCAwIDAgNS43NzE4LTQuMjA1OCA1Ljk4OTQgNS45ODk0IDAgMCAwIDMuOTk3Ny0yLjkwMDEgNi4wNTU3IDYuMDU1NyAwIDAgMC0uNzQ3NS03LjA3Mjl6bS05LjAyMiAxMi42MDgxYTQuNDc1NSA0LjQ3NTUgMCAwIDEtMi44NzY0LTEuMDQwOGwuMTQxOS0uMDgwNCA0Ljc3ODMtMi43NTgyYS43OTQ4Ljc5NDggMCAwIDAgLjM5MjctLjY4MTN2LTYuNzM2OWwyLjAyIDEuMTY4NmEuMDcxLjA3MSAwIDAgMSAuMDM4LjA1MnY1LjU4MjZhNC41MDQgNC41MDQgMCAwIDEtNC40OTQ1IDQuNDk0NHptLTkuNjYwNy00LjEyNTRhNC40NzA4IDQuNDcwOCAwIDAgMS0uNTM0Ni0zLjAxMzdsLjE0Mi4wODUyIDQuNzgzIDIuNzU4MmEuNzcxMi43NzEyIDAgMCAwIC43ODA2IDBsNS44NDI4LTMuMzY4NXYyLjMzMjRhLjA4MDQuMDgwNCAwIDAgMS0uMDMzMi4wNjE1TDkuNzQgMTkuOTUwMmE0LjQ5OTIgNC40OTkyIDAgMCAxLTYuMTQwOC0xLjY0NjR6TTIuMzQwOCA3Ljg5NTZhNC40ODUgNC40ODUgMCAwIDEgMi4zNjU1LTEuOTcyOFYxMS42YS43NjY0Ljc2NjQgMCAwIDAgLjM4NzkuNjc2NWw1LjgxNDQgMy4zNTQzLTIuMDIwMSAxLjE2ODVhLjA3NTcuMDc1NyAwIDAgMS0uMDcxIDBsLTQuODMwMy0yLjc4NjVBNC41MDQgNC41MDQgMCAwIDEgMi4zNDA4IDcuODcyem0xNi41OTYzIDMuODU1OEwxMy4xMDM4IDguMzY0IDE1LjExOTIgNy4yYS4wNzU3LjA3NTcgMCAwIDEgLjA3MSAwbDQuODMwMyAyLjc5MTNhNC40OTQ0IDQuNDk0NCAwIDAgMS0uNjc2NSA4LjEwNDJ2LTUuNjc3MmEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3em0yLjAxMDctMy4wMjMxbC0uMTQyLS4wODUyLTQuNzczNS0yLjc4MThhLjc3NTkuNzc1OSAwIDAgMC0uNzg1NCAwTDkuNDA5IDkuMjI5N1Y2Ljg5NzRhLjA2NjIuMDY2MiAwIDAgMSAuMDI4NC0uMDYxNWw0LjgzMDMtMi43ODY2YTQuNDk5MiA0LjQ5OTIgMCAwIDEgNi42ODAyIDQuNjZ6TTguMzA2NSAxMi44NjNsLTIuMDItMS4xNjM4YS4wODA0LjA4MDQgMCAwIDEtLjAzOC0uMDU2N1Y2LjA3NDJhNC40OTkyIDQuNDk5MiAwIDAgMSA3LjM3NTctMy40NTM3bC0uMTQyLjA4MDVMOC43MDQgNS40NTlhLjc5NDguNzk0OCAwIDAgMC0uMzkyNy42ODEzem0xLjA5NzYtMi4zNjU0bDIuNjAyLTEuNDk5OCAyLjYwNjkgMS40OTk4djIuOTk5NGwtMi41OTc0IDEuNDk5Ny0yLjYwNjctMS40OTk3WiIvPjwvc3ZnPg%3D%3D" alt="Codex" />
-  <img src="https://img.shields.io/badge/Antigravity%20CLI-snow?logo=google&logoColor=4285F4" alt="Antigravity CLI" />
-  <img src="https://img.shields.io/badge/Kimi%20Code-snow?logo=kimi&logoColor=000000" alt="Kimi Code" />
-  <img src="https://img.shields.io/badge/Qwen%20Code-snow?logo=qwen&logoColor=6950EF" alt="Qwen Code" />
 </p>
 
 <p align="center">
@@ -41,47 +28,91 @@
   <a href="https://x.com/qi9098">作者的 X</a>
 </p>
 
+## 孙学是什么
+
+孙宇晨是波场 TRON 的创始人。他在三期长访谈里讲了自己怎么用 AI 过日子，怎么找机会，怎么管钱和身体。他管这套想法叫孙学，说它 “最合适的一点就是零成本安装”，写给 “中国最普通最普通的年轻人”（[00:25:41](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=1541s)）。
+
+这个仓库把其中能动手的部分写成 30 篇教程。每篇先放他的原话和视频时间点，再给一段能直接复制给 AI 的提示词，后面是一步步的手动做法。不会写代码也能照着做。
+
+下面两张图照真实运行的记录画的，点开就是那一篇。
+
+<p align="center">
+  <a href="第1章/生活AI化.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo1_dark.gif"><img src="assets/demo1.gif" width="395" alt="1.1 把生活 AI 化：发一段提示词，AI 建好文件夹，再把随手记写成日报"></picture></a>
+  <a href="第1章/百分之百相信AI.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo2_dark.gif"><img src="assets/demo2.gif" width="395" alt="1.3 百分之百相信 AI：同一个问题问三个模型，先试中间那个方案"></picture></a>
+</p>
+
 ## 先看这几篇
 
-孙学是孙宇晨自己的一套理论，他的说法是给大脑升级操作系统。这里把孙学里能动手的观点，做成 30 篇照着就能跑的 AI 做法。每篇带视频原话时间点、发给 Agent 的提示词和手动步骤，常用工具都在[工具总表](工具总表.md)标了实测价和国内能不能直接用。
-
-| 想做什么 | 直达 | 你会拿到 |
+| 想做什么 | 打开 | 做完会有 |
 | --- | --- | --- |
-| 排查海外 AI 会员跨区与渠道差价 | [3.5 跨境差价](第3章/跨境差价.md) | 网页直付、应用商店内购、跨区定价和分段优惠的核对清单（附 2026-11 Google AI Ultra 实测复盘） |
-| 零成本蹭显卡跑一次性任务 | [1.6 免费算力](第1章/免费算力.md) | 用 Google Colab 或魔搭免费 GPU 跑通批量转录等重任务，结果回存云盘 |
-| 零基础搭好第一个 AI Agent | [0.1 先装一个能动你电脑的 AI](第0章/准备.md) | 装好能读本地文件的 Agent，后面 30 篇都能直接复制提示词跑 |
-| 把日常记录变成每日复盘 | [1.1 把生活 AI 化](第1章/生活AI化.md) | 一个本地文件夹加随手记，AI 每天自动写日报 |
-| 按价格和国内可用性挑工具 | [工具总表](工具总表.md) | 全书工具一页查完，附核实日期和国内替代方案 |
-| 浏览全部 30 篇教程和原话 | [前言与完整目录](前言.md#目录) | 五章 30 节，加四份带时间戳全文和思维导图 |
+| 把每天的随手记和照片变成日报 | [1.1 把生活 AI 化](第1章/生活AI化.md) | 一个存资料的文件夹，说一句 “写日报” 就出一份日报 |
+| 先看看全书讲什么 | [前言和目录](前言.md) | 五章 30 节，哪节讲什么一页看完 |
+| 不花钱，先甩掉一件重复的活 | [1.2 没钱也能开始](第1章/没钱也能开始.md) | 一份流程文件，以后说一句话 AI 就照着做 |
+| 装好第一个能动电脑文件的 AI | [0.1 先装一个能动你电脑的 AI](第0章/准备.md) | 一个能读写本地文件的 Agent，后面每篇的提示词都能直接用 |
+| 挑工具，看价格和国内能不能用 | [工具总表](工具总表.md) | 每个工具的价格、国内能不能直接用、哪天核实的 |
+| 一件事拖着定不下来 | [1.3 百分之百相信 AI](第1章/百分之百相信AI.md) | 三个模型的回答从大胆到保守排好，先试中间那个 |
+| 没有显卡，想转录一批录音 | [1.6 免费算力](第1章/免费算力.md) | 每个录音一份文字稿，用 Colab 或魔搭的免费显卡跑 |
 
 ## 装进 Agent
 
-已经在用 Claude Code、Codex、Antigravity CLI（agy）这类 Agent，两步把整本书的思路装进去：
+<p>
+  <img src="assets/badge_claude_code.svg" alt="Claude Code">
+  <img src="assets/badge_codex.svg" alt="Codex">
+  <img src="assets/badge_antigravity_cli.svg" alt="Antigravity CLI">
+  <img src="assets/badge_kimi_code.svg" alt="Kimi Code">
+  <img src="assets/badge_qwen_code.svg" alt="Qwen Code">
+</p>
 
-1. 安装 skill：
+电脑上已经有这类 Agent 的，可以把全书的观点装进去，让它照孙学的思路给你出主意。
+
+1. 在终端运行这一行，按提示选你在用的 Agent：
 
 ```bash
 npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto
 ```
 
-2. 在对话里直接说 “按孙宇晨的思路帮我想想”，再补充你的处境和预算，它会给出两三条路径和一个能反悔的小实验。
+2. 新开一个对话，把处境写清楚，比如：
 
-<details>
-<summary>没装 Node.js，或者用网页版 AI</summary>
+```text
+按孙宇晨的思路帮我想想。我 29 岁，在二线城市做了五年行政，月薪 7000，想换工作但不知道换什么，下班后每天大概有一个小时。
+```
 
-把 [AGENT.md](AGENT.md) 复制给它，或者让能联网的 AI 直接读取：
+3. 它会把两三条路摆在一张表里，推荐一条，附上用到的原话和时间点，再给一个能反悔的小实验。做完实验，把结果发回同一个对话，让它接着调。
+
+### 装不上的时候
+
+- 卡在下载，或者提示 `Clone timed out`：换成下面这个地址，它只下载 skill 那个文件夹。
+
+```bash
+npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto/skills/justin-sun-ideas
+```
+
+- 没装 Node.js，或者用网页版 AI：把 [AGENT.md](AGENT.md) 整个复制给它，再说处境。能联网的 AI 可以直接读这个地址。
 
 ```text
 https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/main/AGENT.md
 ```
 
-</details>
+- 装好了没反应：新开一个对话，开头写上 “用 justin-sun-ideas 这个 skill”。
 
-## 更多更新
+## 访谈全文
 
-更多实时更新、实操资源和交流见作者的 X：[@qi9098](https://x.com/qi9098)。
+教程里的原话都出自这三期访谈。全文每句带时间，点时间跳到视频，也能整份丢给 AI 问。
 
-想一起聊 AI 工具，可以申请加入作者的 X 交流群：[wousp 的 AI 交流群](https://x.com/i/chat/group_join/g2060761523975270554/1zZ720v4C2)。需要 X 账号，打开链接提交申请，作者审核后通过。
+| 访谈 | 时长 | 聊了什么 | 全文 | 精华 |
+| --- | --- | --- | --- | --- |
+| [邵艾伦](邵艾伦/README.md) | 4 小时 22 分 | 用 AI 过日子，找商机，身体和自由 | [全文](邵艾伦/全文.md) | [15 条](邵艾伦/精华.md) |
+| [金明](金明/README.md)，上半场 | 47 分 | 比特币的量子风险，仓位，AI 产业链 | [全文](金明/全文.md) | [16 条](金明/精华.md) |
+| [金明](金明/README.md)，下半场 | 36 分 | 学巴菲特、马斯克和特朗普，和 Claude 一起做决定 | [全文](金明/下半场全文.md) | [15 条](金明/下半场精华.md) |
+| [Kevin Follonier](Kevin/README.md)，When Shift Happens 第 199 期 | 75 分，英文 | 香蕉，巴菲特午餐，波场和稳定币，AI 时代的安全 | [全文](Kevin/全文.md) | [25 条](Kevin/精华.md) |
+
+一张图看完所有观点，打开[思维导图](思维导图.md)。全文是怎么转出来的、哪几处可能听错，写在[全文说明](全文说明.md)里。
+
+## 更新和交流
+
+每两周照[巡检清单](CHECKLIST.md)核一遍价格和链接，改了什么记在 [CHANGELOG](CHANGELOG.md)。
+
+平时的更新和实操资源发在作者的 X：[@qi9098](https://x.com/qi9098)。想一起聊 AI 工具，可以申请加入作者的 X 交流群：[wousp 的 AI 交流群](https://x.com/i/chat/group_join/g2060761523975270554/1zZ720v4C2)。需要 X 账号，打开链接提交申请，作者审核后通过。
 
 觉得有用，欢迎在页面右上角点 Star。
 
@@ -95,18 +126,13 @@ https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/
 
 ## 贡献
 
-本书仍在持续更新，每月第一个周一照 [巡检清单](CHECKLIST.md) 核一遍价格和链接，欢迎一起把它改得更准。
+原话、时间点、链接或价格不对，开一个[纠错 issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=correction.yml)。想推荐工具，开一个[推荐工具 issue](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=tool.yml)，写清它对应哪篇教程的哪一步、多少钱、国内能不能用。想直接改，写法和提交方式见 [CONTRIBUTING](CONTRIBUTING.md)。
 
-- [内容修正](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=correction.yml)：原话、时间点、链接或价格不对，请指出来。
-- [推荐工具](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/issues/new?template=tool.yml)：写清它对应哪篇教程的哪一步、多少钱、国内能不能用。
-
-写法和提交方式见 [CONTRIBUTING](CONTRIBUTING.md)，每次改了什么记在 [CHANGELOG](CHANGELOG.md)。
-
-感谢本书的每一位撰稿人：
+感谢[每一位撰稿人](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/graphs/contributors)：
 
 <p align="left">
     <a href="https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/graphs/contributors">
-        <img src="https://contrib.rocks/image?repo=wousp112/awesome-justin-sun-ideas-to-ai-howto" alt="贡献者" />
+        <img src="https://contrib.rocks/image?repo=wousp112/awesome-justin-sun-ideas-to-ai-howto" alt="在 GitHub 上看撰稿人名单" />
     </a>
 </p>
 

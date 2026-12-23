@@ -5,8 +5,9 @@
     python3 scripts/check.py --json          同样的结果，输出 JSON
     python3 scripts/check.py --only 原话     只跑一项，可以写多次
 
+原话逐字核对，只忽略标点、空格和大小写。跳过的地方要写省略号，省略号隔开的每一段分别去全文里找。
+精华是转述，没法逐句核对，只查引号里的字和时间点。
 外站链接由 GitHub Actions 里的 lychee 查，这里只查仓库里面的东西。
-精华里的转述没法逐句核对，这里只查引号里的字和时间点。
 """
 import argparse
 import difflib
@@ -39,7 +40,6 @@ UTTERANCE = re.compile(r'^(?:<a id="[^"]+"></a>)?\[(\d\d):(\d\d):(\d\d)\]\s*([^�
 QUOTED = re.compile(r"「([^「」]+)」|“([^“”]+)”|\"([^\"]+)\"")
 SPEAKERS = "孙宇晨|邵艾伦|金明|Kevin|Justin Sun"
 HOST = {"Justin Sun": "孙宇晨"}
-FILLER = re.compile("[啊呃嗯哎呀]")
 BEFORE, AFTER = 5, 120  # 引文开头允许比标的时间早几秒、后面几段允许晚多少秒
 
 problems = []
@@ -68,6 +68,10 @@ def markdown():
 
 def is_transcript(path):
     return path in TRANSCRIPTS.values()
+
+
+def is_highlights(path):
+    return re.search(r"/.*精华\.md$", path)  # 根目录的 精华.md 只是跳转页
 
 
 @lru_cache(None)
@@ -111,8 +115,7 @@ def visible(path):
 def plain(text):
     text = unicodedata.normalize("NFKC", text).lower()
     text = re.sub(r"<[^>]+>|\[(?:原话)?听不清\]", "", text)
-    text = "".join(c for c in FILLER.sub("", text) if c.isalnum())
-    return re.sub(r"([^\W\d_a-z])\1+", r"\1", text)  # “我我都都” 这类口吃按一个字算
+    return "".join(c for c in text if c.isalnum())
 
 
 class Transcript:
@@ -220,7 +223,7 @@ def check_quotes():
                     rows = transcript(video).rows
                     if t > rows[-1]["t"] + 60:
                         report("原话", path, n, f"{m[2]} 超出了视频长度")
-                    elif path.endswith("精华.md") and min(abs(r["t"] - t) for r in rows) > 3:
+                    elif is_highlights(path) and min(abs(r["t"] - t) for r in rows) > 3:
                         report("原话", path, n, f"{m[2]} 在全文里没有对应的发言")
             if is_transcript(path):
                 continue
@@ -253,7 +256,7 @@ def check_quotes():
                         if not english:
                             check_quote(path, n, next(filter(None, q.groups())), m[4], int(m[5]),
                                         anywhere=i < len(quotes) - 1)
-            elif path.endswith("精华.md"):
+            elif is_highlights(path):
                 # 时间点写在每条的最后一行，正文里引号括起来的词只要全文里有就行。
                 folder = Path(path).parent.name
                 name = "金明/下半场全文.md" if "下半场" in path else f"{folder}/全文.md"
@@ -313,12 +316,9 @@ def check_counts():
         (w + r"chapters", len(chapters), "章数"),
     ]
     files = [p for p in markdown() if not is_transcript(p)
-             and p not in ("CHANGELOG.md", "CONTRIBUTING.md")] + ["LICENSE", "NOTICE"]
+             and p not in ("CHANGELOG.md", "CONTRIBUTING.md")]
     for path in files:
-        if path not in tracked():
-            continue
-        lines = visible(path) if path.endswith(".md") else read(path).split("\n")
-        for i, line in enumerate(lines, 1):
+        for i, line in enumerate(visible(path), 1):
             for pattern, want, what in rules:
                 for m in re.finditer(pattern, line, re.I):
                     got = number(m[1])
@@ -338,11 +338,14 @@ def check_counts():
                 real = len([p for p in guides() if p.startswith(f"第{m[1]}章/")])
                 if real != int(m[2]):
                     report("数字", path, i, f"第 {m[1]} 章写的是 {m[2]} 节，实际是 {real} 节")
+            counts = [(m[1], (Path(path).parent / m[2]).as_posix()) for m in re.finditer(r"\[(\d+) 条\]\(([^)]*精华\.md)\)", line)]
             m = re.search(r"(\d+) 个观点", line)
-            if m and path.endswith("精华.md"):
-                real = len(re.findall(r"^### ", read(path), re.M))
-                if real != int(m[1]):
-                    report("数字", path, i, f"写的是 {m[1]} 个观点，实际是 {real} 个")
+            if m and is_highlights(path):
+                counts.append((m[1], path))
+            for got, highlights in counts:
+                real = len(re.findall(r"^### ", read(highlights), re.M)) if highlights in tracked() else 0
+                if real != int(got):
+                    report("数字", path, i, f"{highlights} 写的是 {got} 条，实际是 {real} 条")
     folders = {p.split("/")[0] for p in TRANSCRIPTS.values()}
     if folders != set(INTERVIEWS):
         report("数字", "scripts/check.py", 1, "TRANSCRIPTS 和 INTERVIEWS 对不上")

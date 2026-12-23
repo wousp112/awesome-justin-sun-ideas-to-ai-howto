@@ -12,7 +12,7 @@ body:
     id: guide
     attributes:
       label: 对应哪一篇、哪一步
-      placeholder: 比如 09 机器读得懂，第 3 步转换 PDF
+      placeholder: 比如 1.4 机器读得懂才值钱，第 3 步
     validations:
       required: true
   - type: input
