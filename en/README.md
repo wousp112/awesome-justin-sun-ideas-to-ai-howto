@@ -74,7 +74,7 @@ Chapter 3, Opportunity
 - [3.2 Scout first, bet later](../第3章/先探路再下注.md). A comparison table of candidates and the first one to try.
 - [3.3 Go where the water and grass are](../第3章/逐水草而居.md). The cities where your kind of opportunity clusters.
 - [3.4 Content and investing are not either-or](../第3章/内容和投资.md). Two folders, kept apart and compared now and then.
-- [3.5 Cross-border pricing](3.5-cross-border-pricing.md) EN. One real price gap you checked yourself, with its full cost.
+- [3.5 Cross-border pricing](3.5-cross-border-pricing.md) EN. A table showing the cheapest way for you to buy one membership.
 - [3.6 Find AI applications in data](../第3章/从数据找应用.md). A dataset nobody uses, and what you could do with it.
 - [3.7 Back your gut with numbers](../第3章/直觉配数据.md). One hunch, and three numbers with the pass and fail lines set in advance.
 
