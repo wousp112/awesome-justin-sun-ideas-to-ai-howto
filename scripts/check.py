@@ -12,6 +12,7 @@
 import argparse
 import difflib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -32,6 +33,15 @@ TRANSCRIPTS = {
 }
 INTERVIEWS = ["邵艾伦", "金明", "Kevin"]
 
+# 全文只标了每条发言的开头，按位置估出来的时间个别会差十几秒。估不准的几句照音频听过，开口的秒数记在这里。
+HEARD = {
+    ("0Z-vhBvBmUY", "不要作决定，看 100 套房"): 2419,
+    ("0Z-vhBvBmUY", "探完图再做决定"): 2716,
+    ("0Z-vhBvBmUY", "AI 只能读得懂机器读得懂的东西"): 5613,
+    ("Iwz8DRbwtR8", "Our team has a very important mission"): 3892,
+    ("Iwz8DRbwtR8", "我们团队有一项很重要的任务"): 3892,
+}
+
 YT = re.compile(
     r"\[([^\[\]]*?)((?:\d{1,2}:)?\d{1,2}:\d{2})\]"
     r"\((https://(?:www\.youtube\.com/watch\?v=|youtu\.be/)([\w-]{11})[?&]t=(\d+)s?)\)"
@@ -40,7 +50,7 @@ UTTERANCE = re.compile(r'^(?:<a id="[^"]+"></a>)?\[(\d\d):(\d\d):(\d\d)\]\s*([^�
 QUOTED = re.compile(r"「([^「」]+)」|“([^“”]+)”|\"([^\"]+)\"")
 SPEAKERS = "孙宇晨|邵艾伦|金明|Kevin|Justin Sun"
 HOST = {"Justin Sun": "孙宇晨"}
-BEFORE, AFTER = 5, 120  # 引文开头允许比标的时间早几秒、后面几段允许晚多少秒
+BEFORE, WAIT, AFTER = 5, 15, 120  # 引文第一句允许比标的时间早几秒、晚几秒，后面几句允许晚几秒
 
 problems = []
 
@@ -132,11 +142,12 @@ class Transcript:
                 self.rows[-1]["zh"] += line[2:]
             elif self.rows and line.strip() and not re.match(r"[#>|<]|（", line):
                 self.rows[-1]["said"] += line
-        self.text, self.at = {}, {}
+        self.text, self.at, self.start = {}, {}, {}
         for key in ("said", "zh"):
-            text, at = [], []
+            text, at, self.start[key] = [], [], []
             for i, row in enumerate(self.rows):
                 part = plain(row[key])
+                self.start[key].append((len(at), len(part)))
                 text.append(part)
                 at += [i] * len(part)
             self.text[key], self.at[key] = "".join(text), at
@@ -156,6 +167,13 @@ class Transcript:
                 start = self.text[key].find(segment, start + 1)
         return hits
 
+    def spoken(self, hit):
+        """估一估这段话是第几秒开口的：全文只标了每条发言的开头，按它在这条里的位置往后推。误差随发言变长而变大。"""
+        first, _, (key, pos) = hit
+        begin, size = self.start[key][first]
+        length = self.end(first) - self.rows[first]["t"]
+        return self.rows[first]["t"] + length * (pos - begin) / size, length / 20
+
     def nearest(self, segment, t):
         """找不到时，给出标注时间附近最像的一条发言。"""
         best, score = None, 0
@@ -174,8 +192,8 @@ def transcript(video):
     return Transcript(TRANSCRIPTS[video])
 
 
-def check_quote(path, line, quote, video, t, who=None, lead=True, anywhere=False):
-    """核对一句引文。lead 表示它是署名上方的第一句，要正好落在标注的时间上。"""
+def check_quote(path, line, quote, video, t, who=None, lead=True):
+    """核对一句引文。lead 表示它是这个时间点对着的第一句，点开链接很快就要听到。"""
     tr, last = transcript(video), None
     for seg in filter(None, map(plain, re.split(r"…+|\.{3,}", quote))):
         hits = tr.find(seg)
@@ -183,14 +201,16 @@ def check_quote(path, line, quote, video, t, who=None, lead=True, anywhere=False
             report("原话", path, line, f"全文里没有这句原话：{quote}",
                    segment=seg, transcript=tr.nearest(seg, t), marked=clock(t))
             return
-        if anywhere:
-            continue
-        early, late = (t + BEFORE, t - BEFORE) if lead else (t + AFTER, t)
-        near = [(a, b, c) for a, b, c in hits if tr.rows[a]["t"] <= early and late < tr.end(b)]
+        near = []
+        heard = next((sec for (v, words), sec in HEARD.items() if v == video and seg.startswith(plain(words))), None)
+        for hit in hits:
+            at, slack = (heard, 0) if heard else tr.spoken(hit)
+            if t - BEFORE - slack <= at <= t + slack + (WAIT if lead else AFTER):
+                near.append(hit)
         if not near:
-            real = min((tr.rows[a]["t"] for a, _, _ in hits), key=lambda x: abs(x - t))
-            report("原话", path, line, f"时间点不对，标的是 {clock(t)}，全文里在 {clock(real)}：{quote}",
-                   segment=seg, transcript=tr.nearest(seg, real), marked=clock(t), actual=clock(real))
+            at = heard or round(min((tr.spoken(h)[0] for h in hits), key=lambda x: abs(x - t)))
+            report("原话", path, line, f"时间点不对，标的是 {clock(t)}，这句大约在 {clock(at)} 才说到：{quote}",
+                   segment=seg, transcript=tr.nearest(seg, at), marked=clock(t), actual=clock(at))
             return
         if who and not any(who in tr.rows[a]["who"] for a, _, _ in near):
             report("原话", path, line, f"说话人不对，标的是{who}，全文里是{tr.rows[near[0][0]]['who']}：{quote}",
@@ -202,6 +222,16 @@ def check_quote(path, line, quote, video, t, who=None, lead=True, anywhere=False
                    segment=seg, transcript=tr.nearest(seg, t), marked=clock(t))
             return
         last, lead = min(after), False
+
+
+def cited(line, start, link):
+    """一个时间点前面属于它的引文：从引号到链接中间没有断句。隔了一句的引号只是普通用词。"""
+    quotes = list(QUOTED.finditer(line, start, link))
+    for i, q in enumerate(quotes):
+        between = QUOTED.sub("", line[q.end():link])
+        if not re.search("[。！？]", between):
+            return quotes[i:]
+    return []
 
 
 def check_quotes():
@@ -249,13 +279,12 @@ def check_quotes():
             elif links:
                 before = 0
                 for m in links:
-                    quotes = [q for q in QUOTED.finditer(line, before, m.start())]
+                    quotes = cited(line, before, m.start())
                     before = m.end()
                     for i, q in enumerate(quotes):
                         counted += 1
                         if not english:
-                            check_quote(path, n, next(filter(None, q.groups())), m[4], int(m[5]),
-                                        anywhere=i < len(quotes) - 1)
+                            check_quote(path, n, next(filter(None, q.groups())), m[4], int(m[5]), lead=i == 0)
             elif is_highlights(path):
                 # 时间点写在每条的最后一行，正文里引号括起来的词只要全文里有就行。
                 folder = Path(path).parent.name
@@ -304,7 +333,7 @@ def check_counts():
     w = r"(\d+|one|two|three|four|five|six|seven|eight|nine|ten) "
     chapters = {p.split("/")[0] for p in guides()}
     en_pages = [p for p in markdown() if re.match(r"en/[1-9]", p)]
-    zh_transcripts = len(TRANSCRIPTS) - 1
+    zh_transcripts = sum("\n译：" not in read(p) for p in TRANSCRIPTS.values())
     rules = [
         (n + r"篇(?:照着|教程|都|AI)", len(guides()), "教程篇数"),
         (r"章\s?" + n + r"节", len(guides()), "教程篇数"),
@@ -339,7 +368,7 @@ def check_counts():
                 real = len([p for p in guides() if p.startswith(f"第{m[1]}章/")])
                 if real != int(m[2]):
                     report("数字", path, i, f"第 {m[1]} 章写的是 {m[2]} 节，实际是 {real} 节")
-            counts = [(m[1], (Path(path).parent / m[2]).as_posix()) for m in re.finditer(r"\[精华 (\d+) 条\]\(([^)]*精华\.md)\)", line)]
+            counts = [(m[1], os.path.normpath(os.path.join(os.path.dirname(path), m[2]))) for m in re.finditer(r"\[精华 (\d+) 条\]\(([^)]*精华\.md)\)", line)]
             m = re.search(r"(\d+) 个观点", line)
             if m and is_highlights(path):
                 counts.append((m[1], path))
@@ -563,7 +592,13 @@ BANNED = ["；", "——", r"不是[^，。！？]{0,20}而是", "值得注意",
 def check_wording():
     files = [p for p in markdown() if not is_transcript(p) and p != "CONTRIBUTING.md"]
     for path in files:
-        for n, line in enumerate(read(path).split("\n"), 1):
+        for n, line in enumerate(visible(path), 1):
+            # 代码和逐字引文不改字，不查。
+            if line.startswith(">"):
+                continue
+            line = re.sub(r"`[^`]*`", "", line)
+            if YT.search(line):
+                line = QUOTED.sub("", line)
             for pattern in BANNED:
                 m = re.search(pattern, line)
                 if m:

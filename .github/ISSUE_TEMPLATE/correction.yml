@@ -1,25 +1,25 @@
-name: 内容纠错
-description: 原话、时间点、链接或价格不对
+name: 内容纠错 / Correction
+description: 原话、时间点、链接或价格不对 / A quote, timestamp, link or price is wrong
 title: "纠错 "
 body:
   - type: input
     id: file
     attributes:
-      label: 哪个文件
-      placeholder: 比如 第1章/生活AI化.md
+      label: 哪个文件 / Which file
+      placeholder: 比如 第1章/生活AI化.md / e.g. en/1.1-ai-your-life.md
     validations:
       required: true
   - type: textarea
     id: wrong
     attributes:
-      label: 现在写的是什么
-      description: 把那一句复制过来就行。
+      label: 现在写的是什么 / What it says now
+      description: 把那一句复制过来就行。 / Paste the sentence as it is.
     validations:
       required: true
   - type: textarea
     id: right
     attributes:
-      label: 应该是什么
-      description: 原话和时间点的问题，附上视频里的时间。价格的问题，附上官网链接。
+      label: 应该是什么 / What it should say
+      description: 原话和时间点的问题，附上视频里的时间。价格的问题，附上官网链接。 / For a quote or timestamp, add the time in the video. For a price, add the official link.
     validations:
       required: true

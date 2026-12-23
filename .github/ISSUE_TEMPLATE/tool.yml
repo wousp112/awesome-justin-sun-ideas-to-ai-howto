@@ -1,37 +1,37 @@
-name: 推荐工具
-description: 推荐一个能放进教程的工具
+name: 推荐工具 / Suggest a tool
+description: 推荐一个能放进教程的工具 / Suggest a tool that fits one of the guides
 title: "推荐工具 "
 body:
   - type: input
     id: name
     attributes:
-      label: 工具名字和官网
+      label: 工具名字和官网 / Tool name and website
     validations:
       required: true
   - type: input
     id: guide
     attributes:
-      label: 对应哪一篇、哪一步
-      placeholder: 比如 1.4 机器读得懂才值钱，第 3 步
+      label: 对应哪一篇、哪一步 / Which guide and step
+      placeholder: 比如 1.4 机器读得懂才值钱，第 3 步 / e.g. guide 1.4, step 3
     validations:
       required: true
   - type: input
     id: price
     attributes:
-      label: 多少钱
+      label: 多少钱 / Price
   - type: dropdown
     id: cn
     attributes:
-      label: 国内能直接用吗
+      label: 国内能直接用吗 / Does it work from mainland China
       options:
-        - 能
-        - 部分能
-        - 不能
-        - 不清楚
+        - 能 / Yes
+        - 部分能 / Partly
+        - 不能 / No
+        - 不清楚 / Not sure
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: 为什么推荐它
-      description: 你自己用过的话，说说用来做什么、效果怎么样。
+      label: 为什么推荐它 / Why you recommend it
+      description: 你自己用过的话，说说用来做什么、效果怎么样。 / If you use it yourself, say what for and how it went.

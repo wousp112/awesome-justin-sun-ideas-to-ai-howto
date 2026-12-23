@@ -2,16 +2,22 @@ name: 检查
 
 on:
   push:
+    branches: [main]
   pull_request:
   schedule:
     - cron: "0 2 * * 1"
   workflow_dispatch:
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
 
 jobs:
   links:
+    # 指向本仓库 main 分支的链接由 scripts/check.py 照本地文件核对，新文件合并前线上还没有。
     name: 链接能不能打开
     runs-on: ubuntu-latest
     steps:
@@ -22,6 +28,7 @@ jobs:
             --no-progress
             --accept '200..=299,403,429'
             --exclude 'youtube\.com|youtu\.be|x\.com|twitter\.com'
+            --exclude '^https://(github\.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/(blob|tree|raw)|raw\.githubusercontent\.com/wousp112/awesome-justin-sun-ideas-to-ai-howto)/main/'
             '**/*.md'
           fail: true
 
