@@ -53,6 +53,8 @@ The other 25 guides, the [mind map](思维导图.md) and the notes on each inter
 
 ## Install it into your agent
 
+New here? Start with 0.1 above and skip this section.
+
 Give your AI the ideas from the whole book and ask for advice the Sun Xue way. Pick one of two ways:
 
 - A web chat AI such as ChatGPT, Claude or Gemini: paste all of [AGENT.md](AGENT.md) into the chat. The file is in Chinese. Paste it as it is, and the AI replies in your language. If it can browse, give it this URL instead:
@@ -61,11 +63,13 @@ Give your AI the ideas from the whole book and ask for advice the Sun Xue way. P
 https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/main/AGENT.md
 ```
 
-- A command-line agent such as the ones below: if you have [Node.js](https://nodejs.org/en), run this in a terminal and pick the agent you use. Without Node.js, use the first way.
+- A command-line agent such as the ones below: if you have [Node.js](https://nodejs.org/en), run this in a terminal. Without Node.js, use the first way.
 
 ```bash
-npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto
+npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto -g
 ```
+
+Tick the tool you use with Space and press Enter, then press Enter again for the installation method. `Proceed with installation anyway?` starts on No, so press `←` to choose Yes, or nothing is installed. It asks because a [security scan](https://www.skills.sh/wousp112/awesome-justin-sun-ideas-to-ai-howto/justin-sun-ideas/security/snyk) gave the skill one medium warning: it has the AI search the web for prices and job requirements, so the AI may read pages written by strangers. `-g` installs it for your whole computer, so it works in every folder.
 
 <p>
   <img src="assets/badge_claude_code.svg" alt="Claude Code">
@@ -131,10 +135,12 @@ To back out, just stop. You haven't resigned or spent anything.
 - Stuck downloading, or `Clone timed out`: run this instead. It only downloads the skill folder.
 
 ```bash
-npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto/skills/justin-sun-ideas
+npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto/skills/justin-sun-ideas -g
 ```
 
-- No Node.js: use the first way above and paste [AGENT.md](AGENT.md). It has the same content as the skill.
+- Still cannot connect, or Git is not installed: use the first way above and paste [AGENT.md](AGENT.md). It has the same content as the skill.
+- `Installation cancelled`: `Proceed with installation anyway?` was left on No. Run it again and choose Yes.
+- No Node.js: use the first way as well.
 - Installed but nothing happens: open a new chat and start with "use the justin-sun-ideas skill".
 
 ## Sources
@@ -168,4 +174,4 @@ This slot is the only thing a sponsor gets. Which tools the guides recommend and
 
 ## License
 
-Everything except the interview transcripts is [CC BY 4.0](LICENSE). The transcripts, and the interview quotes used in the guides and the skill, belong to the original creators. See [NOTICE](NOTICE.md).
+Everything except the interview transcripts is [CC BY 4.0](LICENSE). The transcripts, and the interview quotes used in the guides, the summaries, AGENT.md and the skill, belong to the original creators. See [NOTICE](NOTICE.md).

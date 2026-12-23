@@ -19,7 +19,7 @@
 | 和谁合作、投不投某个人 | 5、14、29 | [5.3 看空也不急着做空](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第5章/判断日志.md) |
 | 感情、家人这类私事 | 3、21、26 | [1.7 敏感的事换个入口](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第1章/敏感话题换入口.md) |
 
-用户用英文问时，有英文版的给英文链接：[0.1 Setup](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/en/0.1-setup.md)，[1.1 Put your life on AI](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/en/1.1-ai-your-life.md)，[1.2 Start with no money](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/en/1.2-start-with-no-money.md)，[1.3 Trust AI](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/en/1.3-trust-ai.md)，[1.6 Free compute](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/en/1.6-free-compute.md)。其余的教程只有中文，写明 in Chinese。
+用户用英文问时，有英文版的给英文链接：[0.1 Setup](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/en/0.1-setup.md)，[1.1 Put your life on AI](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/en/1.1-ai-your-life.md)，[1.2 Start with no money](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/en/1.2-start-with-no-money.md)，[1.3 Trust AI](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/en/1.3-trust-ai.md)，[1.6 Free compute](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/en/1.6-free-compute.md)，[3.5 Cross-border pricing](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/en/3.5-cross-border-pricing.md)。其余的教程只有中文，写明 in Chinese。
 
 ## 访谈核心观点
 

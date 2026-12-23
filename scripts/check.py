@@ -12,7 +12,7 @@
 import argparse
 import difflib
 import json
-import os
+import posixpath
 import re
 import subprocess
 import sys
@@ -34,6 +34,7 @@ TRANSCRIPTS = {
 INTERVIEWS = ["邵艾伦", "金明", "Kevin"]
 
 # 全文只标了每条发言的开头，按位置估出来的时间个别会差十几秒。估不准的几句照音频或逐字字幕核过，开口的秒数记在这里。
+# 同样的字在别处也说过的，只认离这个秒数 60 秒以内的那一处，别处照位置估。
 HEARD = {
     ("0Z-vhBvBmUY", "全部 AI 化"): 400,
     ("0Z-vhBvBmUY", "我在北京买了房"): 5242,
@@ -59,6 +60,7 @@ QUOTED = re.compile(r"「([^「」]+)」|“([^“”]+)”|\"([^\"]+)\"")
 SPEAKERS = "孙宇晨|邵艾伦|金明|Kevin|Justin Sun"
 HOST = {"Justin Sun": "孙宇晨"}
 BEFORE, WAIT, AFTER = 5, 15, 120  # 引文第一句允许比标的时间早几秒、晚几秒，后面几句允许晚几秒
+HEARD_RANGE = 60  # HEARD 里的秒数只作用在估出来相差不到这么多秒的那一处
 
 problems = []
 
@@ -71,7 +73,7 @@ def report(check, path, line, message, **extra):
 def tracked():
     out = subprocess.run(
         ["git", "-c", "core.quotepath=off", "ls-files", "-co", "--exclude-standard"],
-        cwd=ROOT, capture_output=True, text=True, check=True).stdout
+        cwd=ROOT, capture_output=True, encoding="utf-8", check=True).stdout
     return [p for p in out.splitlines() if (ROOT / p).is_file()]
 
 
@@ -211,12 +213,17 @@ def check_quote(path, line, quote, video, t, who=None, lead=True):
             return
         near = []
         heard = next((sec for (v, words), sec in HEARD.items() if v == video and seg.startswith(plain(words))), None)
+
+        def spoken(hit):
+            at, slack = tr.spoken(hit)
+            return (heard, 0) if heard and abs(at - heard) <= HEARD_RANGE else (at, slack)
+
         for hit in hits:
-            at, slack = (heard, 0) if heard else tr.spoken(hit)
+            at, slack = spoken(hit)
             if t - BEFORE - slack <= at <= t + slack + (WAIT if lead else AFTER):
                 near.append(hit)
         if not near:
-            at = heard or round(min((tr.spoken(h)[0] for h in hits), key=lambda x: abs(x - t)))
+            at = round(min((spoken(h)[0] for h in hits), key=lambda x: abs(x - t)))
             report("原话", path, line, f"时间点不对，标的是 {clock(t)}，这句大约在 {clock(at)} 才说到：{quote}",
                    segment=seg, transcript=tr.nearest(seg, at), marked=clock(t), actual=clock(at))
             return
@@ -376,7 +383,7 @@ def check_counts():
                 real = len([p for p in guides() if p.startswith(f"第{m[1]}章/")])
                 if real != int(m[2]):
                     report("数字", path, i, f"第 {m[1]} 章写的是 {m[2]} 节，实际是 {real} 节")
-            counts = [(m[1], os.path.normpath(os.path.join(os.path.dirname(path), m[2]))) for m in re.finditer(r"\[精华 (\d+) 条\]\(([^)]*精华\.md)\)", line)]
+            counts = [(m[1], posixpath.normpath(posixpath.join(posixpath.dirname(path), m[2]))) for m in re.finditer(r"\[精华 (\d+) 条\]\(([^)]*精华\.md)\)", line)]
             m = re.search(r"(\d+) 个观点", line)
             if m and is_highlights(path):
                 counts.append((m[1], path))
@@ -424,7 +431,7 @@ def targets(line):
 
 def check_links():
     files, used, total = set(tracked()), set(), 0
-    folders = {str(d) for f in files for d in Path(f).parents}
+    folders = {d.as_posix() for f in files for d in Path(f).parents}
     for path in markdown():
         for n, line in enumerate(visible(path), 1):
             for raw in targets(line):
@@ -447,7 +454,7 @@ def check_links():
                     dest = path if not name else None
                     if name:
                         try:
-                            dest = str((base / name).resolve().relative_to(ROOT))
+                            dest = (base / name).resolve().relative_to(ROOT).as_posix()
                         except ValueError:
                             report("链接", path, n, f"链接指到仓库外面了：{target}")
                             continue
@@ -583,7 +590,7 @@ def check_nav():
         for href, text in re.findall(r'<a href="([^"]+)">([^<]+)</a>', line):
             key = "上一篇" if text.startswith("←") else "下一篇" if text.endswith("→") else "目录"
             name, _, frag = unquote(href).partition("#")
-            dest = str(((ROOT / file).parent / name).resolve().relative_to(ROOT))
+            dest = ((ROOT / file).parent / name).resolve().relative_to(ROOT).as_posix()
             links[key] = (dest, norm(text.strip("← →")))
         for key, j in (("上一篇", i - 1), ("下一篇", i + 1)):
             want = chain[j] if 0 < j < len(chain) else None
@@ -636,6 +643,18 @@ def check_skill():
         a, b = m[2].split("\n"), read("AGENT.md").split("\n")
         n = next((i for i, (x, y) in enumerate(zip(a, b), 1) if x != y), min(len(a), len(b)))
         report("skill", "AGENT.md", n, "和 SKILL.md 的正文不一样，改了一个要同步另一个")
+    # 给英文读者的教程名单，要和 en/ 里的文件一致。
+    lines = read("AGENT.md").split("\n")
+    at = next((i for i, l in enumerate(lines, 1) if "有英文版的给英文链接" in l), 0)
+    if not at:
+        report("skill", "AGENT.md", 1, "没有英文教程的名单")
+        return ""
+    listed = set(re.findall(rf"{REPO}/blob/main/(en/[^)#]+\.md)", lines[at - 1]))
+    pages = {p for p in markdown() if re.match(r"en/\d", p)}
+    for p in sorted(pages - listed):
+        report("skill", "AGENT.md", at, f"英文教程的名单里漏了 {p}")
+    for p in sorted(listed - pages):
+        report("skill", "AGENT.md", at, f"英文教程的名单里有 {p}，仓库里没有这个文件")
     return ""
 
 
@@ -646,6 +665,8 @@ CHECKS = {
 
 
 def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")  # Windows 的终端默认编码印不全中文
     parser = argparse.ArgumentParser(description="检查这个仓库")
     parser.add_argument("--json", action="store_true", help="输出 JSON")
     parser.add_argument("--only", action="append", choices=list(CHECKS), help="只跑这一项")

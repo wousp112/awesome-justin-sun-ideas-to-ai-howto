@@ -29,8 +29,10 @@ If you already use Claude Code, Codex, Antigravity CLI (`agy`) or a similar agen
 ## Install it into your agent
 
 ```bash
-npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto
+npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto -g
 ```
+
+Tick the tool you use with Space and press Enter, then press Enter again for the installation method. `Proceed with installation anyway?` starts on No, so press `←` to choose Yes, or nothing is installed. It asks because a [security scan](https://www.skills.sh/wousp112/awesome-justin-sun-ideas-to-ai-howto/justin-sun-ideas/security/snyk) gave the skill one medium warning: it has the AI search the web for prices and job requirements, so the AI may read pages written by strangers.
 
 Then say "help me think this through the Sun Xue way". It asks about your situation and gives you two or three paths plus a small experiment you can back out of. It answers in the language you write in.
 
@@ -55,7 +57,7 @@ Chapter 1, Put AI into everything
 - [1.3 Trust AI one hundred percent](1.3-trust-ai.md) EN. Three models answer one question, side by side.
 - [1.4 Only machine-readable things count](../第1章/机器读得懂.md). Your most used documents converted to Markdown.
 - [1.5 Let the machine verify](../第1章/让机器验证.md). A Lean proof written by AI and checked by the machine.
-- [1.6 Free compute](1.6-free-compute.md) EN. A one-off job on a free GPU, results saved to your drive.
+- [1.6 Free compute](1.6-free-compute.md) EN. A one-off job on a free GPU, results ready to download.
 - [1.7 Use a different door for sensitive topics](../第1章/敏感话题换入口.md). A table of what you talk to AI about and which entry point each one gets.
 
 Chapter 2, Arm yourself with theory

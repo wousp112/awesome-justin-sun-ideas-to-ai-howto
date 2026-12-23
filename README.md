@@ -55,6 +55,8 @@
 
 ## 装进 Agent
 
+第一次来的，先看上面的 0.1，这一节可以跳过。
+
 把全书的观点交给你的 AI，让它照孙学的思路给你出主意。两种用法，挑一种：
 
 - 网页版 AI，比如 ChatGPT、豆包、Kimi：把 [AGENT.md](AGENT.md) 点开，用右上角的复制按钮复制全文，粘贴到对话里。能联网的，可以直接让它读这个地址，国内网络经常打不开，读不到就粘贴：
@@ -63,11 +65,13 @@
 https://raw.githubusercontent.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/main/AGENT.md
 ```
 
-- 命令行里的 Agent，比如下面这几个：电脑上装了 [Node.js](https://nodejs.org/zh-cn) 的，在终端运行一行命令，按提示选你在用的那个。没装就用上面复制粘贴的办法。
+- 命令行里的 Agent，比如下面这几个：电脑上装了 [Node.js](https://nodejs.org/zh-cn) 的，在终端运行下面这行。没装就用上面复制粘贴的办法。
 
 ```bash
-npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto
+npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto -g
 ```
+
+先选你在用的工具，按空格勾上，回车，问装法时直接回车。看到 `Proceed with installation anyway?` 这一句，默认停在 No，按 `←` 选 Yes 再回车，才会装上。它这么问，是因为[安全扫描](https://www.skills.sh/wousp112/awesome-justin-sun-ideas-to-ai-howto/justin-sun-ideas/security/snyk)给这个 skill 标了一条中等提醒：它会让 AI 上网查价格和招聘要求，可能读到别人写的网页。`-g` 是装给整台电脑，在哪个文件夹打开都能用。
 
 <p>
   <img src="assets/badge_claude_code.svg" alt="Claude Code">
@@ -134,10 +138,12 @@ npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto
 - 卡在下载，或者提示 `Clone timed out`：换成下面这一行，它只下载 skill 那个文件夹。
 
 ```bash
-npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto/skills/justin-sun-ideas
+npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto/skills/justin-sun-ideas -g
 ```
 
-- 没装 Node.js：用上面第一种办法，把 [AGENT.md](AGENT.md) 复制给它，内容和 skill 一样。
+- 还是连不上，或者电脑没装 Git：用上面第一种办法，把 [AGENT.md](AGENT.md) 复制给它，内容和 skill 一样。
+- 提示 `Installation cancelled`：`Proceed with installation anyway?` 那一问选成了 No，再跑一遍，选 Yes。
+- 没装 Node.js：也是用第一种办法。
 - 装好了没反应：新开一个对话，开头写上 “用 justin-sun-ideas 这个 skill”。
 
 ## 访谈全文
@@ -181,4 +187,4 @@ npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto/skills/justin-sun-i
 
 ## 许可证
 
-除四份访谈全文外，仓库里的文件都采用 [CC BY 4.0](LICENSE) 授权。访谈全文，还有教程、精华和 skill 里引用的访谈原话，版权归原作者，详见[授权范围](NOTICE.md)。
+除四份访谈全文外，仓库里的文件都采用 [CC BY 4.0](LICENSE) 授权。访谈全文，还有教程、精华、AGENT.md 和 skill 里引用的访谈原话，版权归原作者，详见[授权范围](NOTICE.md)。
