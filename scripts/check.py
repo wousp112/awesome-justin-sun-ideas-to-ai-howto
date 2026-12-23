@@ -280,7 +280,8 @@ def check_english_times(path):
             report("原话", path, 1, "英文页开头没有指向中文页的链接")
             return
         zh = m[1]
-    known = {(m[4], m[5]) for m in YT.finditer(read(zh))}
+    pages = read(zh) + (read("AGENT.md") if path == "README.en.md" else "")  # 首页的示例回答引的是 AGENT.md 里的原话
+    known = {(m[4], m[5]) for m in YT.finditer(pages)}
     for n, line in enumerate(visible(path), 1):
         for m in YT.finditer(line):
             if (m[4], m[5]) not in known:
@@ -338,7 +339,7 @@ def check_counts():
                 real = len([p for p in guides() if p.startswith(f"第{m[1]}章/")])
                 if real != int(m[2]):
                     report("数字", path, i, f"第 {m[1]} 章写的是 {m[2]} 节，实际是 {real} 节")
-            counts = [(m[1], (Path(path).parent / m[2]).as_posix()) for m in re.finditer(r"\[(\d+) 条\]\(([^)]*精华\.md)\)", line)]
+            counts = [(m[1], (Path(path).parent / m[2]).as_posix()) for m in re.finditer(r"\[精华 (\d+) 条\]\(([^)]*精华\.md)\)", line)]
             m = re.search(r"(\d+) 个观点", line)
             if m and is_highlights(path):
                 counts.append((m[1], path))

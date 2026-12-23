@@ -72,10 +72,54 @@ npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto
 2. Open a new chat and describe your situation, for example:
 
 ```text
-Help me think this through the Sun Xue way. I'm 26, I run community for a small crypto startup in Lisbon, I'm bored and wonder if I should leave the industry. I have about 5 hours a week and no savings to burn.
+Help me think this through the Sun Xue way.
+I'm 26, I run community for a small crypto startup in Lisbon,
+I'm bored and wonder if I should leave the industry.
+I have about 5 hours a week and no savings to burn.
 ```
 
 3. It puts two or three options in a table, recommends one with the quotes and timestamps it relied on, and gives you a small experiment you can back out of. When you've tried it, post the result in the same chat and let it adjust.
+
+<details>
+<summary>See a real answer</summary>
+
+Run in Claude Code on 2026-12-23 with the message above. Cuts are marked with an ellipsis.
+
+---
+
+You're deciding whether to leave crypto, but you don't yet know whether you're bored of the industry, the company or community work itself. With about 5 hours a week and no savings, keep the job while you find out.
+
+#### Three routes
+
+| Route | What you do | What you could get | Biggest unknown |
+|---|---|---|---|
+| A. Change the work, stay put | Take on something next to community at your startup, such as product research, partnerships or growth data | A new skill, paid for, and quickest to try | Whether a small company will let you |
+| B. Scout outside while employed | Talk to people in other roles and industries, and try a sample task | A real comparison before you move | How well your experience transfers |
+| C. Same role, new industry | Apply for community jobs outside crypto | A clean test of whether crypto is the problem | You may be just as bored, and pay could drop |
+
+I'd take B, and use A as one of the options you scout. It fits your hours, costs you no income, and can tell the three kinds of boredom apart. Sun's advice for big choices is to look widely first. His example is flats: "Don't make a decision, look at 100 homes. This is the most critical part." (my translation from Chinese, [Alan Shao interview, 00:40:33](https://www.youtube.com/watch?v=0Z-vhBvBmUY&t=2433s)). You don't need 100, but you need more than the one you're in.
+
+Boredom is also worth taking seriously: "If you going to build in an industry for a long time, you better still keep this kind of the fun in yourself." ([Kevin Follonier interview, 00:11:30](https://www.youtube.com/watch?v=Iwz8DRbwtR8&t=690s)). Those are his views; the plan here is my design for your situation.
+
+#### A small experiment
+
+1. List what you did at work recently and mark each item "want more", "fine" or "drained".
+2. Pick three directions: one new function in crypto, community in another industry, and one thing you're curious about for no practical reason.
+3. For each, talk to a couple of people who do it. Ask what last week looked like, what's dull about it and how someone gets in.
+4. For each, make one small sample, such as a teardown of a community, a short user research summary or a partnership pitch. Use only material you're free to share.
+5. Compare them: did you want to keep going, did anyone respond with interest, and could you get in without a pay cut?
+
+Keep going with a direction if you find yourself working on it unprompted and someone offers a next step, like an intro, a trial task or an interview.
+
+Change direction if the sample feels like a chore or every route in requires money or unpaid time you don't have. If all the outside options bore you too, look harder at your current role or company.
+
+To back out, just stop. You haven't resigned or spent anything.
+
+...
+
+---
+
+</details>
 
 ### If the install fails
 

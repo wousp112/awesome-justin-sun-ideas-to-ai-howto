@@ -15,7 +15,7 @@ jobs:
     name: 链接能不能打开
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: lycheeverse/lychee-action@v2.9.0
         with:
           args: >-
@@ -29,5 +29,5 @@ jobs:
     name: 原话、数字、目录和写法
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: python3 scripts/check.py
