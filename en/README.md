@@ -21,7 +21,7 @@ If you already use Claude Code, Codex, Antigravity CLI (`agy`) or a similar agen
 ## How each guide works
 
 - It opens with what Sun said, with a timestamp that jumps to that point in the video.
-- "What you end up with" shows a real output from running the prompt, except in 1.6, where it describes the result. People and source material in the examples are made up.
+- "What you end up with" shows a real output from running the prompt, translated into English. People and source material in the examples are made up.
 - "Let your AI set it up" is a prompt to paste into your agent.
 - "Step by step" is the same job done by hand.
 - "Tools" has two columns. "Recommended" is what worked best in testing. "Works in mainland China" needs no foreign network, phone number or card, and any condition is written next to it.
