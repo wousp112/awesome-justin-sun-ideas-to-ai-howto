@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """照 思维导图.md 里的 mermaid 重画 思维导图.png 和 思维导图_dark.png。
 
-    pip install playwright && playwright install chromium-headless-shell
+    pip install playwright pillow && playwright install chromium-headless-shell
     python3 scripts/mindmap.py
 
 加了新访谈，先改 思维导图.md，再跑一遍。左右怎么分写在 LEFT 里，其余的放右边。
@@ -10,6 +10,7 @@ import html
 import re
 from pathlib import Path
 
+from PIL import Image
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -108,5 +109,7 @@ with sync_playwright() as p:
     for name, dark in (("思维导图.png", False), ("思维导图_dark.png", True)):
         page.set_content(f"<style>body{{margin:0}}svg{{display:block}}</style>{draw(root, width, dark)}")
         page.locator("svg").screenshot(path=str(ROOT / name))
+        # 图里只有色块和字，256 色足够，文件能小三分之二。
+        Image.open(ROOT / name).convert("RGB").quantize(256, dither=0).save(ROOT / name, optimize=True)
         print(name, page.locator("svg").bounding_box())
     browser.close()
