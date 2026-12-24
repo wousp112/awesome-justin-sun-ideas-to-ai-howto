@@ -6,7 +6,7 @@
 
 > 简而言之就是孙学、薄肌、黄毛，三个都具备，我觉得就可以开工了。
 >
-> 孙宇晨，[邵艾伦那期 00:14:16](https://www.youtube.com/watch?v=0Z-vhBvBmUY&t=856s)
+> 孙宇晨，[邵艾伦那期 00:14:36](https://www.youtube.com/watch?v=0Z-vhBvBmUY&t=876s)
 
 ## 本章内容
 

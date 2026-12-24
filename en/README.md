@@ -4,11 +4,11 @@
 
 > "The best thing about Sun Xue is that it installs at zero cost. It's like AI: you distill the skill and install it."
 >
-> Justin Sun, [William Joy interview 25:41](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=1541s)
+> Justin Sun, [William Joy interview 25:34](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=1534s)
 
 "Sun Xue" (孙学) is Justin Sun's name for his own way of thinking. He describes it as an operating system upgrade for your brain. This book takes the parts you can act on and turns each one into an AI how-to you can follow.
 
-The Chinese edition is the source. This English edition covers the preface, the setup guide, and the guides most readers open first. The rest are listed below with a one-line summary and a link to the Chinese page. Your browser or your AI can translate those well enough to follow.
+The Chinese edition is the source. Six pages are in English: 0.1, 1.1, 1.2, 1.3, 1.6 and 3.5. The other 25 guides are in Chinese only. They are listed below with a one-line summary and a link to the Chinese page, and your browser or your AI can translate them well enough to follow.
 
 Quotes on these pages are translated from the Chinese transcripts. The original Chinese wording and the video timestamps are on the linked Chinese pages and in the full transcripts.
 
@@ -21,16 +21,18 @@ If you already use Claude Code, Codex, Antigravity CLI (`agy`) or a similar agen
 ## How each guide works
 
 - It opens with what Sun said, with a timestamp that jumps to that point in the video.
-- "What you end up with" shows a real output from running the prompt. People and source material in the examples are made up. The outputs are real.
+- "What you end up with" shows a real output from running the prompt, translated into English. People and source material in the examples are made up.
 - "Let your AI set it up" is a prompt to paste into your agent.
 - "Step by step" is the same job done by hand.
-- "Tools" has two columns. "Recommended" is what worked best in testing. "Works in mainland China" needs no foreign phone number or card.
+- "Tools" has two columns. "Recommended" is what worked best in testing. "Works in mainland China" needs no foreign network, phone number or card, and any condition is written next to it.
 
 ## Install it into your agent
 
 ```bash
-npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto
+npx skills add wousp112/awesome-justin-sun-ideas-to-ai-howto -g
 ```
+
+Tick the tool you use with Space and press Enter, then press Enter again for the installation method. `Proceed with installation anyway?` starts on No, so press `←` to choose Yes, or nothing is installed. It asks because a [security scan](https://www.skills.sh/wousp112/awesome-justin-sun-ideas-to-ai-howto/justin-sun-ideas/security/snyk) gave the skill one medium warning: it has the AI search the web for prices and job requirements, so the AI may read pages written by strangers.
 
 Then say "help me think this through the Sun Xue way". It asks about your situation and gives you two or three paths plus a small experiment you can back out of. It answers in the language you write in.
 
@@ -55,7 +57,7 @@ Chapter 1, Put AI into everything
 - [1.3 Trust AI one hundred percent](1.3-trust-ai.md) EN. Three models answer one question, side by side.
 - [1.4 Only machine-readable things count](../第1章/机器读得懂.md). Your most used documents converted to Markdown.
 - [1.5 Let the machine verify](../第1章/让机器验证.md). A Lean proof written by AI and checked by the machine.
-- [1.6 Free compute](1.6-free-compute.md) EN. A one-off job on a free GPU, results saved to your drive.
+- [1.6 Free compute](1.6-free-compute.md) EN. A one-off job on a free GPU, results ready to download.
 - [1.7 Use a different door for sensitive topics](../第1章/敏感话题换入口.md). A table of what you talk to AI about and which entry point each one gets.
 
 Chapter 2, Arm yourself with theory
@@ -74,7 +76,7 @@ Chapter 3, Opportunity
 - [3.2 Scout first, bet later](../第3章/先探路再下注.md). A comparison table of candidates and the first one to try.
 - [3.3 Go where the water and grass are](../第3章/逐水草而居.md). The cities where your kind of opportunity clusters.
 - [3.4 Content and investing are not either-or](../第3章/内容和投资.md). Two folders, kept apart and compared now and then.
-- [3.5 Cross-border pricing](3.5-cross-border-pricing.md) EN. One real price gap you checked yourself, with its full cost.
+- [3.5 Cross-border pricing](3.5-cross-border-pricing.md) EN. A table showing the cheapest way for you to buy one membership.
 - [3.6 Find AI applications in data](../第3章/从数据找应用.md). A dataset nobody uses, and what you could do with it.
 - [3.7 Back your gut with numbers](../第3章/直觉配数据.md). One hunch, and three numbers with the pass and fail lines set in advance.
 
@@ -97,6 +99,6 @@ Appendix
 
 - [Tool table](../工具总表.md), Chinese. Every tool in the book with price, mainland China access and the date it was last checked.
 - [Templates](../模板/README.md), Chinese.
-- Transcripts, Chinese, timestamped: [Alan Shao interview](../邵艾伦/全文.md), [William Joy interview, part one](../金明/全文.md) and [part two](../金明/下半场全文.md). English original with Chinese translation: [Kevin Follonier interview](../Kevin/全文.md), still a draft. How they were made is in [全文说明](../全文说明.md).
+- Transcripts, Chinese, timestamped: [Alan Shao interview](../邵艾伦/全文.md), [William Joy interview, part one](../金明/全文.md) and [part two](../金明/下半场全文.md). English original with Chinese translation, checked against the audio: [Kevin Follonier interview](../Kevin/全文.md). How they were made is in [全文说明](../全文说明.md).
 
 Chapter 5 covers positions and markets. Those views are Justin Sun's own. The guides there help you record, research and review. They do not tell you what to buy or sell.

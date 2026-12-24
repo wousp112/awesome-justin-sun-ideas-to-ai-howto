@@ -2,49 +2,43 @@ name: 检查
 
 on:
   push:
+    branches: [main]
   pull_request:
   schedule:
     - cron: "0 2 * * 1"
   workflow_dispatch:
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
 
 jobs:
   links:
+    # 万里汇这类国内网站从 GitHub 的机器访问很慢，超时放宽到 40 秒，重试 5 次。
+    # 指向本仓库 main 分支的链接由 scripts/check.py 照本地文件核对，新文件合并前线上还没有。
     name: 链接能不能打开
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: lycheeverse/lychee-action@v2.9.0
         with:
           args: >-
             --no-progress
             --accept '200..=299,403,429'
+            --timeout 40
+            --max-retries 5
+            --retry-wait-time 5
             --exclude 'youtube\.com|youtu\.be|x\.com|twitter\.com'
+            --exclude '^https://(github\.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/(blob|tree|raw)|raw\.githubusercontent\.com/wousp112/awesome-justin-sun-ideas-to-ai-howto)/main/'
             '**/*.md'
           fail: true
 
   text:
-    name: 文字和 skill
+    name: 原话、数字、目录和写法
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: 不用的写法
-        run: |
-          files=$(git -c core.quotepath=off ls-files '*.md' | grep -v '全文.md' | grep -v 'CONTRIBUTING.md')
-          bad=0
-          for p in '；' '——' '不是[^，。！？]{0,20}而是' '值得注意' '说白了' '\*\*'; do
-            if echo "$files" | xargs -d '\n' grep -nE "$p"; then bad=1; fi
-          done
-          if [ "$bad" = 1 ]; then echo "上面这些行用了 CONTRIBUTING.md 里说不用的写法"; exit 1; fi
-      - name: skill 和 AGENT.md 一致
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          skill = Path("skills/justin-sun-ideas/SKILL.md").read_text(encoding="utf-8")
-          body = skill.split("\n---\n", 1)[1].lstrip("\n")
-          if body != Path("AGENT.md").read_text(encoding="utf-8"):
-              raise SystemExit("skills/justin-sun-ideas/SKILL.md 的正文和 AGENT.md 不一样，改了一个要同步另一个")
-          print("一致")
-          PY
+      - uses: actions/checkout@v7
+      - run: python3 scripts/check.py
