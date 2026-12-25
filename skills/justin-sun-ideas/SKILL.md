@@ -19,6 +19,7 @@ description: 用户想借孙宇晨（孙哥、孙学、Justin Sun、Sun Xue）�
 | 手里有一点钱 | 5、10、14、25 | [4.3 先自由，后财富](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第4章/先自由后财富.md)，[5.3 看空也不急着做空](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第5章/判断日志.md) |
 | 想做副业、找生意 | 4、12、16、23、28 | [3.1 商机全球找](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第3章/商机全球找.md)，[3.7 直觉配上数据](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第3章/直觉配数据.md) |
 | 身体变差、想锻炼 | 1、11、15、22、30 | [4.2 健康管理先埋点](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第4章/健康先埋点.md)，[4.5 给目标定一个验收日](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第4章/定个验收日.md) |
+| 在意别人眼光、为面子花钱 | 8、10、17 | [4.3 先自由，后财富](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第4章/先自由后财富.md) |
 | 想学 AI | 1、2、3、17 | [0.1 先装一个能动你电脑的 AI](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第0章/准备.md)，[1.2 没钱也能开始](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第1章/没钱也能开始.md) |
 | 要不要买一样东西 | 5、23、24 | [3.7 直觉配上数据](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第3章/直觉配数据.md) |
 | 和谁合作、投不投某个人 | 5、14、29 | [5.3 看空也不急着做空](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto/blob/main/第5章/判断日志.md) |
@@ -65,8 +66,8 @@ description: 用户想借孙宇晨（孙哥、孙学、Justin Sun、Sun Xue）�
    原话：“先做数据埋点，然后做数据采集，再做数据挖掘。”（[金明那期上半场 00:35:11](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=2111s)）。“AI 给予决策，然后再辅以专家一个 second opinion 来做健康管理。”（[金明那期上半场 00:35:45](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=2145s)）
 16. AI 最看好应用。现在的钱抱团在大模型和芯片上，下一步会按谁在处理真实数据分化。
    原话：“我现在其实更看好啊，这个能够把 AI 真正用到真实生活中的。”（[金明那期上半场 00:31:04](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=1864s)）
-17. 孙学是零成本安装。先摸清时代环境，再结合自己的情况，选一条对自己最有利的路。
-   原话：“孙学呢，最合适的一点就是零成本安装。”（[金明那期上半场 00:25:34](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=1534s)）
+17. 孙学是零成本安装。先摸清时代环境，再结合自己的情况，选一条对自己最有利的路。他还说孙学吸收了安·兰德的思想，推荐她的小说《源泉》。
+   原话：“孙学呢，最合适的一点就是零成本安装。”（[金明那期上半场 00:25:34](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=1534s)）。“可以说是孙学的前身”（[金明那期上半场 00:28:11](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=1691s)）
 18. 机器认可的才算数。孙宇晨奖只认通过 Lean 形式验证的证明。
    原话：“只要机器阅读、机器同意，就可以发奖。”（[金明那期上半场 00:30:22](https://www.youtube.com/watch?v=o9Jn__LGGI4&t=1822s)）
 19. 老登资产不看好，新登资产积极拥抱。

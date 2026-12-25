@@ -84,7 +84,7 @@ Chapter 4, Body and freedom
 
 - [4.1 Your body is your capital](../第4章/身体是本钱.md). Wearable data handed to AI to watch the trend.
 - [4.2 Instrument your health first](../第4章/健康先埋点.md). A table of lab results and questions for your doctor.
-- [4.3 Freedom first, wealth after](../第4章/先自由后财富.md). Your minimum monthly spend and your buffer, worked out.
+- [4.3 Freedom first, wealth after](../第4章/先自由后财富.md). Your minimum monthly spend and your buffer, worked out, plus a check for money spent to impress others.
 - [4.4 Create more, consume less](../第4章/多创造少消费.md). One tutorial, published.
 - [4.5 Give the goal a check-in date](../第4章/定个验收日.md). A file with your starting number, target, date and how it will be measured.
 
